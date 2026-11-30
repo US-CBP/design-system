@@ -26,10 +26,10 @@ export class CbpPopover {
   @Prop({ reflect: true }) open: boolean;
 
   /** Specifies the popover height in CSS units (preferably relative units such as rem). */
-  @Prop() height: string;
+  @Prop() maxHeight: string;
 
   /** Specifies the popover width in CSS units (preferably relative units such as rem). */
-  @Prop() width: string;
+  @Prop() maxWidth: string;
 
   /** sets where the popover will be displayed and where the caret will be placed */
   @Prop({ reflect: true }) position: "top-start" | "top" | "top-end" | "right-start" | "right" | "right-end" | "bottom-start" | "bottom" | "bottom-end" | "left-start" | "left" | "left-end" = "top";
@@ -48,10 +48,12 @@ export class CbpPopover {
 
   componentDidLoad() {
     setCSSProps(this.host, {
-      'height': this.height,
-      'width': this.width,
+      'max-height': this.maxHeight,
+      'max-width': this.maxWidth,
       ...this.sx,
     });
+
+    this.control = document.querySelector(`[aria-controls=${this.host.id}]:not(#${this.host.id} [aria-controls=${this.host.id}])`); 
   }
 
 /** A public method for opening the popover. */
@@ -66,12 +68,11 @@ export class CbpPopover {
     this.open = false;
   }
 
-  handleKeyUp(e) {
+  private handleKeyUp(e) {
     if(e.key == 'Escape') this.closePopover();
   }
 
   componentDidRender() {
-    this.control = document.querySelector(`[aria-controls=${this.host.id}]:not(#${this.host.id} [aria-controls=${this.host.id}])`); 
     if(this.open){
       const floatUiprops: floatUIProps= {
           placement: this.position,
@@ -79,6 +80,10 @@ export class CbpPopover {
             mainAxis: 16,
           },
           flip: true,
+          size: {
+            width: (parseFloat(window?.getComputedStyle(this.host).getPropertyValue('width'))),
+            height: (parseFloat(window?.getComputedStyle(this.host).getPropertyValue('height')))
+          },
           shift: true,
         }
   
@@ -103,7 +108,8 @@ export class CbpPopover {
               target-prop="open" 
               controls={this.uid}
               context={getInvertedContext(this.context)}
-              sx='{"margin-left":"auto"}'  
+              accessibility-text="Close Popover"
+              sx='{"margin-left":"auto"}'
             >
               <cbp-icon name="circle-xmark"></cbp-icon>
             </cbp-button>
@@ -111,7 +117,13 @@ export class CbpPopover {
           }
         </div>
         <slot></slot>
-        <slot name="cbp-popover-actions"></slot>
+        { this.host.querySelector('[slot=cbp-popover-actions]') &&
+          <div
+            class="cbp-popover-actions-container"
+          >
+            <slot name="cbp-popover-actions" />
+          </div>
+        }
       </Host>
     );
   }
