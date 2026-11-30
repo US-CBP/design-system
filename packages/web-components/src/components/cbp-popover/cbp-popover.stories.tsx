@@ -10,12 +10,12 @@ export default {
       description: 'Specifies whether the popover is open or closed.',
       control: 'boolean',
     },
-    maxHeight: {
-      description: 'Specifies a custom CSS max-height for the popover',
+    height: {
+      description: 'Specifies a custom CSS height for the popover',
       control: 'text'
     },
-    maxWidth: {
-      description: 'Specifies a custom CSS max-Width for the popover',
+    width: {
+      description: 'Specifies a custom CSS width for the popover',
       control: 'text'
     },
     headerContent: {
@@ -26,7 +26,7 @@ export default {
       name: "Actions Layout",
       description: "Choose actions layout of the popover component",
       control: "select",
-      options: ["single", "double", "triple", "none"],
+      options: ["single", "double", "triple"],
     },
     actionsFill: {
       name: "Actions Fill",
@@ -104,17 +104,15 @@ const renderActions = (uid, layout, fill,  context, { btn1, btn2, btn3 }) => {
           ${btn1.label}
       </cbp-button>
     `;
-  } else if (layout === 'single') {
+  } else{
     return `
       <cbp-button slot="cbp-popover-actions" tag="${btn1.tag}" ${btn1.tag == 'a' ? `href="#"` : ''} color="${btn1.color}" fill="${fill}" ${context ? `context="${context}"` : ``} target-prop="open" controls=${uid}>
         ${btn1.label}
       </cbp-button>`;
-  } else {
-    return ``;
   }
 };
 
-const PopoverTemplate = ({open, maxHeight, maxWidth, position, color, headerContent, headerClose, actionsLayout, actionsFill, actionsConfig, uid, context, sx }) => {
+const PopoverTemplate = ({open, height, width, position, color, headerContent, headerClose, actionsLayout, actionsFill, actionsConfig, uid, context, sx }) => {
   return `
     <cbp-button
       color="secondary"
@@ -128,8 +126,8 @@ const PopoverTemplate = ({open, maxHeight, maxWidth, position, color, headerCont
     <cbp-popover
       ${uid ? `uid="${uid}"` : ''}
       ${open ? 'open' : ''}
-      ${maxHeight ? `max-height="${maxHeight}"` : ''}
-      ${maxWidth ? `max-width="${maxWidth}"` : ''}
+      ${height ? `height="${height}"` : ''}
+      ${width ? `width="${width}"` : ''}
       ${position ? `position="${position}"` : ''}
       ${color ? `color="${color}"` : ''}
       ${headerClose ? `header-close="${headerClose}"`: ``}

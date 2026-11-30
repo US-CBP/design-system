@@ -26,10 +26,10 @@ export class CbpPopover {
   @Prop({ reflect: true }) open: boolean;
 
   /** Specifies the popover height in CSS units (preferably relative units such as rem). */
-  @Prop() maxHeight: string;
+  @Prop() height: string;
 
   /** Specifies the popover width in CSS units (preferably relative units such as rem). */
-  @Prop() maxWidth: string;
+  @Prop() width: string;
 
   /** sets where the popover will be displayed and where the caret will be placed */
   @Prop({ reflect: true }) position: "top-start" | "top" | "top-end" | "right-start" | "right" | "right-end" | "bottom-start" | "bottom" | "bottom-end" | "left-start" | "left" | "left-end" = "top";
@@ -48,8 +48,8 @@ export class CbpPopover {
 
   componentDidLoad() {
     setCSSProps(this.host, {
-      'max-height': this.maxHeight,
-      'max-width': this.maxWidth,
+      'max-height': this.height,
+      'max-width': this.width,
       ...this.sx,
     });
 
@@ -73,6 +73,8 @@ export class CbpPopover {
   }
 
   componentDidRender() {
+    !this.control ? this.control = document.querySelector(`[aria-controls=${this.host.id}]:not(#${this.host.id} [aria-controls=${this.host.id}])`): ``; 
+
     if(this.open){
       const floatUiprops: floatUIProps= {
           placement: this.position,
