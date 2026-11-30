@@ -39,6 +39,8 @@ cbp-popover {
   z-index: var(--cbp-z-index-level-2);
   box-shadow: var(--cbp-shadow-level-2-center);
   width: min-content;
+  max-height: 100vh;
+  max-width: 100vw;
   position: absolute;
   top: 0;
   left: 0;
@@ -48,7 +50,7 @@ cbp-popover {
   }
 
   //Popover Header:
-  [slot=cbpPopoverHeader]{
+  .cbp-popover-header{
     display: inline-flex;
     gap: var(--cbp-space-2x);
     align-items: center;
@@ -60,22 +62,26 @@ cbp-popover {
     padding-inline: var(--cbp-space-4x);
     font-size: var(--cbp-font-size-heading-md);
     font-weight: var(--cbp-font-weight-medium);
+
+    & > [slot=cbp-popover-header]{
+      display: inherit;
+    }
   }
   
-  &[danger] [slot=cbpPopoverHeader]{
+  &[color=danger] .cbp-popover-header{
     --cbp-popover-header-color-bg: var(--cbp-popover-header-danger-color-bg);
   }
 
   //Popover Content
-  & > *:not([slot=cbpPopoverHeader]):not([slot=cbpPopoverActions]){
+  & > *:not(.cbp-popover-header):not([slot=cbp-popover-actions]){
     display: block;
-    height: calc(100% - var(--cbp-space-14x) - var(--cbp-space-11x)); //100% - cbpPopoverHeader - cbpPopoverActions
+    height: calc(100% - var(--cbp-space-14x) - var(--cbp-space-11x)); //100% - cbp-popover-header - cbp-popover-actions
     padding: var(--cbp-space-4x);
     overflow-y: auto;
   }
 
   //Popover actions
-  [slot=cbpPopoverActions]{
+  [slot=cbp-popover-actions]{
     display: flex;
     gap: var(--cbp-space-half-x);
   

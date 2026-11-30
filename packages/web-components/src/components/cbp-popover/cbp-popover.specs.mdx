@@ -6,18 +6,22 @@ import { Meta, Markdown } from "@storybook/addon-docs/blocks";
 
 ## Purpose
 
-* the Popover component allows for the disclosure of supplemental, non-essential information via a triggering element
+* the Popover is a container that may be hidden and revealed in relation to a triggering element
 
 ## Functional Requirements
 
-* The Popover is a generic wrapper that positions content in reference to the associated control.
+* The Popover is a container and its contents are provided by the application (slotted).
+* The Popover is a generic container that positions content in reference to the associated control.
+* The Popover is hidden by default and can be revealed by a control/triggering element.
 * The Popover may optionally contain a title and/or actions in the form of buttons (or links).
 
 ## Technical Specifications
 
 ### User Interactions
 
+* A control on the page should be visible to reveal the Popover. This is typically a Button component and is not part of the popover component.
 * Popovers are essentially containers and any user interactions will be handled by slotted content and components.
+* Pressing `escape` will close the popover.
 
 ### Responsiveness
 
@@ -25,6 +29,8 @@ import { Meta, Markdown } from "@storybook/addon-docs/blocks";
 
 ### Accessibility
 
+* A Popover is essentially a modal dialog (that is positioned at the edge of the screen) and has a `role="dialog"`.
+* The control references the drawer by `id` with an `aria-controls` attribute.
 * It is highly recommended that the popovers contain a title, using the appropriate level heading.
 
 ### Additional Notes and Considerations
