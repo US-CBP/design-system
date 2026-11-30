@@ -48,8 +48,8 @@ export class CbpPopover {
 
   componentDidLoad() {
     setCSSProps(this.host, {
-      'max-height': this.height,
-      'max-width': this.width,
+      'height': this.height,
+      'width': this.width,
       ...this.sx,
     });
 
