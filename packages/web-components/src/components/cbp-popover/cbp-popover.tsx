@@ -56,7 +56,7 @@ export class CbpPopover {
     this.control = document.querySelector(`[aria-controls=${this.host.id}]:not(#${this.host.id} [aria-controls=${this.host.id}])`); 
   }
 
-/** A public method for opening the popover. */
+  /** A public method for opening the popover. */
   @Method()
   async openPopover() {
     this.open = true;
@@ -82,10 +82,10 @@ export class CbpPopover {
             mainAxis: 16,
           },
           flip: true,
-          size: {
-            width: (parseFloat(window?.getComputedStyle(this.host).getPropertyValue('width'))),
-            height: (parseFloat(window?.getComputedStyle(this.host).getPropertyValue('height')))
-          },
+          // size: { //Techdebt: overriding the height/width props leading to layout and responsive issues. Need to investigate implementation more to get a better result
+          //   width: (parseFloat(window?.getComputedStyle(this.host).getPropertyValue('width'))),
+          //   height: (parseFloat(window?.getComputedStyle(this.host).getPropertyValue('height')))
+          // },
           shift: true,
         }
   
