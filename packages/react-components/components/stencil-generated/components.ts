@@ -55,6 +55,7 @@ import { CbpNavItem as CbpNavItemElement, defineCustomElement as defineCbpNavIte
 import { CbpNotice as CbpNoticeElement, defineCustomElement as defineCbpNotice } from '@cbpds/web-components/dist/components/cbp-notice.js';
 import { CbpPagination as CbpPaginationElement, defineCustomElement as defineCbpPagination } from '@cbpds/web-components/dist/components/cbp-pagination.js';
 import { CbpPanel as CbpPanelElement, defineCustomElement as defineCbpPanel } from '@cbpds/web-components/dist/components/cbp-panel.js';
+import { CbpPopover as CbpPopoverElement, defineCustomElement as defineCbpPopover } from '@cbpds/web-components/dist/components/cbp-popover.js';
 import { CbpRadio as CbpRadioElement, defineCustomElement as defineCbpRadio } from '@cbpds/web-components/dist/components/cbp-radio.js';
 import { CbpResizeObserver as CbpResizeObserverElement, defineCustomElement as defineCbpResizeObserver } from '@cbpds/web-components/dist/components/cbp-resize-observer.js';
 import { CbpSection as CbpSectionElement, defineCustomElement as defineCbpSection } from '@cbpds/web-components/dist/components/cbp-section.js';
@@ -686,6 +687,17 @@ export const CbpPanel: StencilReactComponent<CbpPanelElement, CbpPanelEvents, Co
     react: React,
     events: {} as CbpPanelEvents,
     defineCustomElement: defineCbpPanel,
+});
+
+export type CbpPopoverEvents = NonNullable<unknown>;
+
+export const CbpPopover: StencilReactComponent<CbpPopoverElement, CbpPopoverEvents, Components.CbpPopover> = /*@__PURE__*/ createComponent<CbpPopoverElement, CbpPopoverEvents, Components.CbpPopover>({
+    tagName: 'cbp-popover',
+    elementClass: CbpPopoverElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpPopoverEvents,
+    defineCustomElement: defineCbpPopover,
 });
 
 export type CbpRadioEvents = {
