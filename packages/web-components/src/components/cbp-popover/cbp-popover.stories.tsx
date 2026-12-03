@@ -99,7 +99,7 @@ const renderActions = (uid, layout, fill,  context, { btn1, btn2, btn3 }) => {
       <cbp-button slot="cbp-popover-actions" tag="${btn3.tag}" ${btn3.tag == 'a' ? `href="#"` : ''} color="${btn3.color}" fill="${fill}" ${context ? `context="${context}"` : ``} >
           ${btn3.label}
       </cbp-button>
-      <cbp-button slot="cbp-popover-actions" tag="${btn2.tag}" ${btn2.tag == 'a' ? `href="#"` : ''} color="${btn2.color}" fill="${fill}" >
+      <cbp-button slot="cbp-popover-actions" tag="${btn2.tag}" ${btn2.tag == 'a' ? `href="#"` : ''} color="${btn2.color}" fill="${fill}" ${context ? `context="${context}"` : ``}>
           ${btn2.label}
       </cbp-button>
       <cbp-button slot="cbp-popover-actions" tag="${btn1.tag}" ${btn1.tag == 'a' ? `href="#"` : ''} color="${btn1.color}" fill="${fill}" ${context ? `context="${context}"` : ``} target-prop="open" controls=${uid}>
@@ -152,7 +152,7 @@ Popover.args ={
   uid: "popover",
   headerContent: "<cbp-icon name='check-circle'></cbp-icon> Header",
   actionsFill: "solid",
-  actionsLayout: "triple",
+  actionsLayout: "single",
   actionsConfig: {
     btn1: {
       label: "Close",

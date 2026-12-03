@@ -104,10 +104,6 @@ InternalFooter.storyName = 'Internal';
 
 const ExternalTemplate = ({ footerNav, linkList, logoSrc}) => {
 
-  setTimeout(() => {
-      document.getElementById("externalFooterList").removeAttribute("role")
-    }, 100);
-
    return `
     <cbp-footer 
       ${logoSrc ? `logo-src=${logoSrc}` : ''}
