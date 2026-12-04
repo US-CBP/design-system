@@ -38,8 +38,8 @@ cbp-popover {
   border-radius: var(--cbp-border-radius-3);
   z-index: var(--cbp-z-index-level-2);
   box-shadow: var(--cbp-shadow-level-2-center);
-  width: 21rem; //375px(mobile viewport) - 40px rounded up to closest rem
-  min-width: fit-content; // avoid situations where actions cause a horizontal scrollbar
+  width: 18rem; //375px(mobile viewport) - 40px rounded up to closest rem
+  min-width: min-content; // avoid situations where actions cause a horizontal scrollbar
   max-height: 100vh;
   max-width: 100vw;
   position: absolute;

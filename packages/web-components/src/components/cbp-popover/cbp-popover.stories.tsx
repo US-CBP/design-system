@@ -24,6 +24,10 @@ export default {
       description: 'Specifies what is in the header slot of the popover',
       control: 'text'
     },
+    bodyContent: {
+      description: 'Specifies what is in the generic slot (body) of the popover',
+      control: 'text'
+    },
     actionsLayout:{
       name: "Actions Layout",
       description: "Choose actions layout of the popover component",
@@ -99,7 +103,7 @@ const renderActions = (uid, layout, fill,  context, { btn1, btn2, btn3 }) => {
       <cbp-button slot="cbp-popover-actions" tag="${btn3.tag}" ${btn3.tag == 'a' ? `href="#"` : ''} color="${btn3.color}" fill="${fill}" ${context ? `context="${context}"` : ``} >
           ${btn3.label}
       </cbp-button>
-      <cbp-button slot="cbp-popover-actions" tag="${btn2.tag}" ${btn2.tag == 'a' ? `href="#"` : ''} color="${btn2.color}" fill="${fill}" >
+      <cbp-button slot="cbp-popover-actions" tag="${btn2.tag}" ${btn2.tag == 'a' ? `href="#"` : ''} color="${btn2.color}" fill="${fill}" ${context ? `context="${context}"` : ``}>
           ${btn2.label}
       </cbp-button>
       <cbp-button slot="cbp-popover-actions" tag="${btn1.tag}" ${btn1.tag == 'a' ? `href="#"` : ''} color="${btn1.color}" fill="${fill}" ${context ? `context="${context}"` : ``} target-prop="open" controls=${uid}>
@@ -114,7 +118,7 @@ const renderActions = (uid, layout, fill,  context, { btn1, btn2, btn3 }) => {
   }
 };
 
-const PopoverTemplate = ({open, height, width, position, color, headerContent, headerClose, actionsLayout, actionsFill, actionsConfig, uid, context, sx }) => {
+const PopoverTemplate = ({open, height, width, position, color, headerContent, headerClose, bodyContent, actionsLayout, actionsFill, actionsConfig, uid, context, sx }) => {
   return `
     <cbp-button
       color="secondary"
@@ -136,11 +140,12 @@ const PopoverTemplate = ({open, height, width, position, color, headerContent, h
       ${context && context != 'light-inverts' ? `context="${context}"` : ''}
       ${sx ? `sx='${JSON.stringify(sx)}'` : ''}
     >
-      <div slot="cbp-popover-header">
+      ${headerContent ? 
+      `<div slot="cbp-popover-header">
         ${headerContent}
-      </div>
+      </div>` : ``}
       <div>
-        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades
+        ${bodyContent}
       </div>
       ${actionsLayout ? renderActions(uid, actionsLayout, actionsFill, getInvertedContext(context), actionsConfig) : ``}
     </cbp-popover>
@@ -151,8 +156,9 @@ export const Popover: any = PopoverTemplate.bind({});
 Popover.args ={
   uid: "popover",
   headerContent: "<cbp-icon name='check-circle'></cbp-icon> Header",
+  bodyContent: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades",
+  actionsLayout: "single",
   actionsFill: "solid",
-  actionsLayout: "triple",
   actionsConfig: {
     btn1: {
       label: "Close",

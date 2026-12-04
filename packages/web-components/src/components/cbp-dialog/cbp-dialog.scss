@@ -58,6 +58,7 @@ cbp-dialog {
     z-index: var(--cbp-z-index-level-top);
     width: 21rem; //375px(mobile viewport) - 40px rounded up to closest rem
     max-width: 90vw;
+    min-width: min-content; // avoid situations where actions cause a horizontal scrollbar
     max-height: 90vh;
     box-shadow: var(--cbp-dialog-shadow);
     border-radius: var(--cbp-dialog-border-radius);

@@ -113,6 +113,7 @@
 cbp-card {
   display: flex;
   flex-direction: column;
+  min-width: min-content; // avoid situations where actions cause a horizontal scrollbar 
   max-width: 100%;
   background-color: var(--cbp-card-color-background);
   border-radius: var(--cbp-card-border-radius);
