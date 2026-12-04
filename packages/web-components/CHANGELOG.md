@@ -7,6 +7,7 @@ The React components are wrappers generated from this package and will share the
 ## [unpublished] TBD
 
 * Initial version of `cbp-popover` released.
+* Updated `cbp-card`, `cbp-dialog`, and `cbp-popover` to use `min-width: min-content` to avoid horizontal scrolling or overflow when the action buttons are wider than the container.
 * Major Package updates (please regression test):
   * Stencil upgraded to v4.45.5.
   * React Output Target upgraded to v1.8.2 (major version upgrade).
