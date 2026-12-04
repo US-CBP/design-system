@@ -11,12 +11,12 @@ export const config: Config = {
   validatePrimaryPackageOutputTarget: true,
   outputTargets: [
     reactOutputTarget({
-      componentCorePackage: '@cbpds/web-components',
-      proxiesFile: '../react-components/components/stencil-generated/index.ts',
+      //componentCorePackage: '@cbpds/web-components',
+      //proxiesFile: '../react-components/components/stencil-generated/index.ts',
       // Optional configurations
       // module: true,
       // includeImportCustomElements: true,
-      //outDir: '../react-components/components/stencil-generated/'
+      outDir: '../react-components/components/stencil-generated/'
     }),
     {
       type: 'dist', // The dist type is to generate the component(s) as a reusable library that can be self-lazy loading
@@ -76,7 +76,7 @@ export const config: Config = {
     })
   ],
   testing: {
-    browserHeadless: "new",
+    browserHeadless: true,
   },
   env: {
     version: pkgVersion,

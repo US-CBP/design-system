@@ -12,7 +12,6 @@
       "dom.iterable",
       "es2017"
     ],
-    "moduleResolution": "bundler", // was "node"
     "module": "esnext",
     "target": "es2017",
     "noUnusedLocals": true,
