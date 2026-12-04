@@ -24,6 +24,10 @@ export default {
       description: 'Specifies what is in the header slot of the popover',
       control: 'text'
     },
+    bodyContent: {
+      description: 'Specifies what is in the generic slot (body) of the popover',
+      control: 'text'
+    },
     actionsLayout:{
       name: "Actions Layout",
       description: "Choose actions layout of the popover component",
@@ -114,7 +118,7 @@ const renderActions = (uid, layout, fill,  context, { btn1, btn2, btn3 }) => {
   }
 };
 
-const PopoverTemplate = ({open, height, width, position, color, headerContent, headerClose, actionsLayout, actionsFill, actionsConfig, uid, context, sx }) => {
+const PopoverTemplate = ({open, height, width, position, color, headerContent, headerClose, bodyContent, actionsLayout, actionsFill, actionsConfig, uid, context, sx }) => {
   return `
     <cbp-button
       color="secondary"
@@ -140,7 +144,7 @@ const PopoverTemplate = ({open, height, width, position, color, headerContent, h
         ${headerContent}
       </div>
       <div>
-        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades
+        ${bodyContent}
       </div>
       ${actionsLayout ? renderActions(uid, actionsLayout, actionsFill, getInvertedContext(context), actionsConfig) : ``}
     </cbp-popover>
@@ -151,6 +155,7 @@ export const Popover: any = PopoverTemplate.bind({});
 Popover.args ={
   uid: "popover",
   headerContent: "<cbp-icon name='check-circle'></cbp-icon> Header",
+  bodyContent: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades",
   actionsFill: "solid",
   actionsLayout: "single",
   actionsConfig: {

@@ -100,6 +100,7 @@ export class CbpPopover {
         onKeyUp={e => this.handleKeyUp(e)}
         role="dialog"
       >
+         { this.host.querySelector('[slot=cbp-popover-header]') &&
         <div
           class='cbp-popover-header'
         >
@@ -118,6 +119,7 @@ export class CbpPopover {
             : ``  
           }
         </div>
+        }
         <slot></slot>
         { this.host.querySelector('[slot=cbp-popover-actions]') &&
           <div
