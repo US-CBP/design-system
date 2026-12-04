@@ -4,9 +4,20 @@ This CHANGELOG.md tracks the updates to the web components package of the CBP de
 
 The React components are wrappers generated from this package and will share the same changes. Projects using React 19 may use the native web components without React wrappers.
 
+## [unpublished] TBD
+
+* Initial version of `cbp-popover` released.
+* Major Package updates (please regression test):
+  * Stencil upgraded to v4.45.5.
+  * React Output Target upgraded to v1.8.2 (major version upgrade).
+    * React devDependencies have been moved to peerDependencies.
+    * React types have been removed from devDependencies and should be inferred from the React version in use.
+  * Typescript upgraded to v^6.x (major version upgrade).
+  * Storybook upgraded to v10.6.9.
+
 ## [0.9.0-beta.5] 11-23-2026
 
-* Initial version of the `cbp-security-banner` released.
+* Initial version of `cbp-security-banner` released.
 * BREAKING: Updated `cbp-list`, `cbp-section`, and `cbp-typography` to validate the specified tags rendered against valid values. If you were specifying unsupported values in the `tag` property, it will no longer work and a console warning will be logged.
 * BREAKING: Updated the `cbp-footer` component to include the DHS Seal and identifying text.
   * Some small changes were made to the slotted content in the internal footer story, which should be updated or re-copied into applications already using the CBP design system.
