@@ -140,9 +140,10 @@ const PopoverTemplate = ({open, height, width, position, color, headerContent, h
       ${context && context != 'light-inverts' ? `context="${context}"` : ''}
       ${sx ? `sx='${JSON.stringify(sx)}'` : ''}
     >
-      <div slot="cbp-popover-header">
+      ${headerContent ? 
+      `<div slot="cbp-popover-header">
         ${headerContent}
-      </div>
+      </div>` : ``}
       <div>
         ${bodyContent}
       </div>
@@ -156,8 +157,8 @@ Popover.args ={
   uid: "popover",
   headerContent: "<cbp-icon name='check-circle'></cbp-icon> Header",
   bodyContent: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades",
-  actionsFill: "solid",
   actionsLayout: "single",
+  actionsFill: "solid",
   actionsConfig: {
     btn1: {
       label: "Close",
