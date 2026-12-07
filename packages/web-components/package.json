@@ -38,7 +38,7 @@
     "build-pages": "stencil build --docs && storybook build --output-dir storybook-static"
   },
   "dependencies": {
-    "@stencil/core": "4.45.5",
+    "@stencil/core": "4.45.6",
     "@floating-ui/dom": "^1.7.6",
     "focus-trap": "^8.2.2",
     "tabbable": "^6.5.0"
