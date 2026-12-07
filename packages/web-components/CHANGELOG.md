@@ -7,13 +7,14 @@ The React components are wrappers generated from this package and will share the
 ## [unpublished] TBD
 
 * Initial version of `cbp-popover` released.
-* Updated `cbp-card`, `cbp-dialog`, and `cbp-popover` to use `min-width: min-content` to avoid horizontal scrolling or overflow when the action buttons are wider than the container.
+* Updated `cbp-card`, `cbp-dialog`, and `cbp-popover` to use `min-width: min-content` to avoid horizontal scrolling or overflow when the action buttons or other content is wider than the container.
 * Major Package updates (please regression test):
   * Stencil upgraded to v4.45.5.
   * React Output Target upgraded to v1.8.2 (major version upgrade).
+    * Fixes reported security vulnerabilities.
     * React devDependencies have been moved to peerDependencies.
     * React types have been removed from devDependencies and should be inferred from the React version in use.
-  * Typescript upgraded to v^6.x (major version upgrade).
+  * Typescript upgraded to v6.0.3 (major version upgrade).
   * Storybook upgraded to v10.6.9.
 
 ## [0.9.0-beta.5] 11-23-2026
