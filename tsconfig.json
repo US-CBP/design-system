@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     "module": "esnext",
+    "moduleResolution": "bundler", // was "node"
     "resolveJsonModule": true,
     "declaration": true,
     "noImplicitAny": false,

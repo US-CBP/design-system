@@ -7,702 +7,1014 @@
 
 /* eslint-disable */
 
-import { CbpAccordionItem as CbpAccordionItemElement, defineCustomElement as defineCbpAccordionItem } from "@cbpds/web-components/dist/components/cbp-accordion-item.js";
-import { CbpAccordion as CbpAccordionElement, defineCustomElement as defineCbpAccordion } from "@cbpds/web-components/dist/components/cbp-accordion.js";
-import { CbpActionBar as CbpActionBarElement, defineCustomElement as defineCbpActionBar } from "@cbpds/web-components/dist/components/cbp-action-bar.js";
-import { CbpAppHeader as CbpAppHeaderElement, defineCustomElement as defineCbpAppHeader } from "@cbpds/web-components/dist/components/cbp-app-header.js";
-import { CbpApp as CbpAppElement, defineCustomElement as defineCbpApp } from "@cbpds/web-components/dist/components/cbp-app.js";
-import { CbpBadge as CbpBadgeElement, defineCustomElement as defineCbpBadge } from "@cbpds/web-components/dist/components/cbp-badge.js";
-import { CbpBanner as CbpBannerElement, defineCustomElement as defineCbpBanner } from "@cbpds/web-components/dist/components/cbp-banner.js";
-import { CbpBreadcrumb as CbpBreadcrumbElement, defineCustomElement as defineCbpBreadcrumb } from "@cbpds/web-components/dist/components/cbp-breadcrumb.js";
-import { CbpButton as CbpButtonElement, defineCustomElement as defineCbpButton } from "@cbpds/web-components/dist/components/cbp-button.js";
-import { CbpCard as CbpCardElement, defineCustomElement as defineCbpCard } from "@cbpds/web-components/dist/components/cbp-card.js";
-import { CbpCheckbox as CbpCheckboxElement, defineCustomElement as defineCbpCheckbox } from "@cbpds/web-components/dist/components/cbp-checkbox.js";
-import { CbpChip as CbpChipElement, defineCustomElement as defineCbpChip } from "@cbpds/web-components/dist/components/cbp-chip.js";
-import { CbpContainer as CbpContainerElement, defineCustomElement as defineCbpContainer } from "@cbpds/web-components/dist/components/cbp-container.js";
-import { CbpDialog as CbpDialogElement, defineCustomElement as defineCbpDialog } from "@cbpds/web-components/dist/components/cbp-dialog.js";
-import { CbpDrawer as CbpDrawerElement, defineCustomElement as defineCbpDrawer } from "@cbpds/web-components/dist/components/cbp-drawer.js";
-import { CbpDropdownItem as CbpDropdownItemElement, defineCustomElement as defineCbpDropdownItem } from "@cbpds/web-components/dist/components/cbp-dropdown-item.js";
-import { CbpDropdown as CbpDropdownElement, defineCustomElement as defineCbpDropdown } from "@cbpds/web-components/dist/components/cbp-dropdown.js";
-import { CbpExpand as CbpExpandElement, defineCustomElement as defineCbpExpand } from "@cbpds/web-components/dist/components/cbp-expand.js";
-import { CbpFileInput as CbpFileInputElement, defineCustomElement as defineCbpFileInput } from "@cbpds/web-components/dist/components/cbp-file-input.js";
-import { CbpFlexItem as CbpFlexItemElement, defineCustomElement as defineCbpFlexItem } from "@cbpds/web-components/dist/components/cbp-flex-item.js";
-import { CbpFlex as CbpFlexElement, defineCustomElement as defineCbpFlex } from "@cbpds/web-components/dist/components/cbp-flex.js";
-import { CbpFooter as CbpFooterElement, defineCustomElement as defineCbpFooter } from "@cbpds/web-components/dist/components/cbp-footer.js";
-import { CbpFormFieldWrapper as CbpFormFieldWrapperElement, defineCustomElement as defineCbpFormFieldWrapper } from "@cbpds/web-components/dist/components/cbp-form-field-wrapper.js";
-import { CbpFormField as CbpFormFieldElement, defineCustomElement as defineCbpFormField } from "@cbpds/web-components/dist/components/cbp-form-field.js";
-import { CbpGridItem as CbpGridItemElement, defineCustomElement as defineCbpGridItem } from "@cbpds/web-components/dist/components/cbp-grid-item.js";
-import { CbpGrid as CbpGridElement, defineCustomElement as defineCbpGrid } from "@cbpds/web-components/dist/components/cbp-grid.js";
-import { CbpHide as CbpHideElement, defineCustomElement as defineCbpHide } from "@cbpds/web-components/dist/components/cbp-hide.js";
-import { CbpIcon as CbpIconElement, defineCustomElement as defineCbpIcon } from "@cbpds/web-components/dist/components/cbp-icon.js";
-import { CbpLink as CbpLinkElement, defineCustomElement as defineCbpLink } from "@cbpds/web-components/dist/components/cbp-link.js";
-import { CbpList as CbpListElement, defineCustomElement as defineCbpList } from "@cbpds/web-components/dist/components/cbp-list.js";
-import { CbpLoader as CbpLoaderElement, defineCustomElement as defineCbpLoader } from "@cbpds/web-components/dist/components/cbp-loader.js";
-import { CbpMulticol as CbpMulticolElement, defineCustomElement as defineCbpMulticol } from "@cbpds/web-components/dist/components/cbp-multicol.js";
-import { CbpNavItem as CbpNavItemElement, defineCustomElement as defineCbpNavItem } from "@cbpds/web-components/dist/components/cbp-nav-item.js";
-import { CbpNotice as CbpNoticeElement, defineCustomElement as defineCbpNotice } from "@cbpds/web-components/dist/components/cbp-notice.js";
-import { CbpPagination as CbpPaginationElement, defineCustomElement as defineCbpPagination } from "@cbpds/web-components/dist/components/cbp-pagination.js";
-import { CbpPanel as CbpPanelElement, defineCustomElement as defineCbpPanel } from "@cbpds/web-components/dist/components/cbp-panel.js";
-import { CbpRadio as CbpRadioElement, defineCustomElement as defineCbpRadio } from "@cbpds/web-components/dist/components/cbp-radio.js";
-import { CbpResizeObserver as CbpResizeObserverElement, defineCustomElement as defineCbpResizeObserver } from "@cbpds/web-components/dist/components/cbp-resize-observer.js";
-import { CbpSection as CbpSectionElement, defineCustomElement as defineCbpSection } from "@cbpds/web-components/dist/components/cbp-section.js";
-import { CbpSegmentedButtonGroup as CbpSegmentedButtonGroupElement, defineCustomElement as defineCbpSegmentedButtonGroup } from "@cbpds/web-components/dist/components/cbp-segmented-button-group.js";
-import { CbpSkipNav as CbpSkipNavElement, defineCustomElement as defineCbpSkipNav } from "@cbpds/web-components/dist/components/cbp-skip-nav.js";
-import { CbpStructuredListItem as CbpStructuredListItemElement, defineCustomElement as defineCbpStructuredListItem } from "@cbpds/web-components/dist/components/cbp-structured-list-item.js";
-import { CbpStructuredList as CbpStructuredListElement, defineCustomElement as defineCbpStructuredList } from "@cbpds/web-components/dist/components/cbp-structured-list.js";
-import { CbpSubnavItem as CbpSubnavItemElement, defineCustomElement as defineCbpSubnavItem } from "@cbpds/web-components/dist/components/cbp-subnav-item.js";
-import { CbpSubnav as CbpSubnavElement, defineCustomElement as defineCbpSubnav } from "@cbpds/web-components/dist/components/cbp-subnav.js";
-import { CbpTabPanel as CbpTabPanelElement, defineCustomElement as defineCbpTabPanel } from "@cbpds/web-components/dist/components/cbp-tab-panel.js";
-import { CbpTab as CbpTabElement, defineCustomElement as defineCbpTab } from "@cbpds/web-components/dist/components/cbp-tab.js";
-import { CbpTable as CbpTableElement, defineCustomElement as defineCbpTable } from "@cbpds/web-components/dist/components/cbp-table.js";
-import { CbpTabs as CbpTabsElement, defineCustomElement as defineCbpTabs } from "@cbpds/web-components/dist/components/cbp-tabs.js";
-import { CbpTag as CbpTagElement, defineCustomElement as defineCbpTag } from "@cbpds/web-components/dist/components/cbp-tag.js";
-import { CbpToast as CbpToastElement, defineCustomElement as defineCbpToast } from "@cbpds/web-components/dist/components/cbp-toast.js";
-import { CbpToggle as CbpToggleElement, defineCustomElement as defineCbpToggle } from "@cbpds/web-components/dist/components/cbp-toggle.js";
-import { CbpTooltip as CbpTooltipElement, defineCustomElement as defineCbpTooltip } from "@cbpds/web-components/dist/components/cbp-tooltip.js";
-import { CbpTypography as CbpTypographyElement, defineCustomElement as defineCbpTypography } from "@cbpds/web-components/dist/components/cbp-typography.js";
-import { CbpUniversalHeader as CbpUniversalHeaderElement, defineCustomElement as defineCbpUniversalHeader } from "@cbpds/web-components/dist/components/cbp-universal-header.js";
-import { CbpUsaBanner as CbpUsaBannerElement, defineCustomElement as defineCbpUsaBanner } from "@cbpds/web-components/dist/components/cbp-usa-banner.js";
-import type { EventName, StencilReactComponent } from '@stencil/react-output-target/runtime';
-import { createComponent } from '@stencil/react-output-target/runtime';
 import React from 'react';
+import { createComponent } from '@stencil/react-output-target/runtime';
+import type { Components } from '@cbpds/web-components/dist/components';
+import { CbpAccordion as CbpAccordionElement, defineCustomElement as defineCbpAccordion } from '@cbpds/web-components/dist/components/cbp-accordion.js';
+import { CbpAccordionItem as CbpAccordionItemElement, defineCustomElement as defineCbpAccordionItem } from '@cbpds/web-components/dist/components/cbp-accordion-item.js';
+import { CbpActionBar as CbpActionBarElement, defineCustomElement as defineCbpActionBar } from '@cbpds/web-components/dist/components/cbp-action-bar.js';
+import { CbpApp as CbpAppElement, defineCustomElement as defineCbpApp } from '@cbpds/web-components/dist/components/cbp-app.js';
+import { CbpAppHeader as CbpAppHeaderElement, defineCustomElement as defineCbpAppHeader } from '@cbpds/web-components/dist/components/cbp-app-header.js';
+import { CbpBadge as CbpBadgeElement, defineCustomElement as defineCbpBadge } from '@cbpds/web-components/dist/components/cbp-badge.js';
+import { CbpBanner as CbpBannerElement, defineCustomElement as defineCbpBanner } from '@cbpds/web-components/dist/components/cbp-banner.js';
+import { CbpBreadcrumb as CbpBreadcrumbElement, defineCustomElement as defineCbpBreadcrumb } from '@cbpds/web-components/dist/components/cbp-breadcrumb.js';
+import { CbpButton as CbpButtonElement, defineCustomElement as defineCbpButton } from '@cbpds/web-components/dist/components/cbp-button.js';
+import { CbpCard as CbpCardElement, defineCustomElement as defineCbpCard } from '@cbpds/web-components/dist/components/cbp-card.js';
+import { CbpCarousel as CbpCarouselElement, defineCustomElement as defineCbpCarousel } from '@cbpds/web-components/dist/components/cbp-carousel.js';
+import { CbpCarouselItem as CbpCarouselItemElement, defineCustomElement as defineCbpCarouselItem } from '@cbpds/web-components/dist/components/cbp-carousel-item.js';
+import { CbpCheckbox as CbpCheckboxElement, defineCustomElement as defineCbpCheckbox } from '@cbpds/web-components/dist/components/cbp-checkbox.js';
+import { CbpChip as CbpChipElement, defineCustomElement as defineCbpChip } from '@cbpds/web-components/dist/components/cbp-chip.js';
+import { CbpCodeSnippet as CbpCodeSnippetElement, defineCustomElement as defineCbpCodeSnippet } from '@cbpds/web-components/dist/components/cbp-code-snippet.js';
+import { CbpContainer as CbpContainerElement, defineCustomElement as defineCbpContainer } from '@cbpds/web-components/dist/components/cbp-container.js';
+import { CbpDialog as CbpDialogElement, defineCustomElement as defineCbpDialog } from '@cbpds/web-components/dist/components/cbp-dialog.js';
+import { CbpDotIndicator as CbpDotIndicatorElement, defineCustomElement as defineCbpDotIndicator } from '@cbpds/web-components/dist/components/cbp-dot-indicator.js';
+import { CbpDrawer as CbpDrawerElement, defineCustomElement as defineCbpDrawer } from '@cbpds/web-components/dist/components/cbp-drawer.js';
+import { CbpDropdown as CbpDropdownElement, defineCustomElement as defineCbpDropdown } from '@cbpds/web-components/dist/components/cbp-dropdown.js';
+import { CbpDropdownItem as CbpDropdownItemElement, defineCustomElement as defineCbpDropdownItem } from '@cbpds/web-components/dist/components/cbp-dropdown-item.js';
+import { CbpExpand as CbpExpandElement, defineCustomElement as defineCbpExpand } from '@cbpds/web-components/dist/components/cbp-expand.js';
+import { CbpFileInput as CbpFileInputElement, defineCustomElement as defineCbpFileInput } from '@cbpds/web-components/dist/components/cbp-file-input.js';
+import { CbpFlex as CbpFlexElement, defineCustomElement as defineCbpFlex } from '@cbpds/web-components/dist/components/cbp-flex.js';
+import { CbpFlexItem as CbpFlexItemElement, defineCustomElement as defineCbpFlexItem } from '@cbpds/web-components/dist/components/cbp-flex-item.js';
+import { CbpFloatingAction as CbpFloatingActionElement, defineCustomElement as defineCbpFloatingAction } from '@cbpds/web-components/dist/components/cbp-floating-action.js';
+import { CbpFooter as CbpFooterElement, defineCustomElement as defineCbpFooter } from '@cbpds/web-components/dist/components/cbp-footer.js';
+import { CbpForm as CbpFormElement, defineCustomElement as defineCbpForm } from '@cbpds/web-components/dist/components/cbp-form.js';
+import { CbpFormField as CbpFormFieldElement, defineCustomElement as defineCbpFormField } from '@cbpds/web-components/dist/components/cbp-form-field.js';
+import { CbpFormFieldWrapper as CbpFormFieldWrapperElement, defineCustomElement as defineCbpFormFieldWrapper } from '@cbpds/web-components/dist/components/cbp-form-field-wrapper.js';
+import { CbpGrid as CbpGridElement, defineCustomElement as defineCbpGrid } from '@cbpds/web-components/dist/components/cbp-grid.js';
+import { CbpGridItem as CbpGridItemElement, defineCustomElement as defineCbpGridItem } from '@cbpds/web-components/dist/components/cbp-grid-item.js';
+import { CbpHide as CbpHideElement, defineCustomElement as defineCbpHide } from '@cbpds/web-components/dist/components/cbp-hide.js';
+import { CbpIcon as CbpIconElement, defineCustomElement as defineCbpIcon } from '@cbpds/web-components/dist/components/cbp-icon.js';
+import { CbpLink as CbpLinkElement, defineCustomElement as defineCbpLink } from '@cbpds/web-components/dist/components/cbp-link.js';
+import { CbpList as CbpListElement, defineCustomElement as defineCbpList } from '@cbpds/web-components/dist/components/cbp-list.js';
+import { CbpListbox as CbpListboxElement, defineCustomElement as defineCbpListbox } from '@cbpds/web-components/dist/components/cbp-listbox.js';
+import { CbpLoader as CbpLoaderElement, defineCustomElement as defineCbpLoader } from '@cbpds/web-components/dist/components/cbp-loader.js';
+import { CbpMenu as CbpMenuElement, defineCustomElement as defineCbpMenu } from '@cbpds/web-components/dist/components/cbp-menu.js';
+import { CbpMenuItem as CbpMenuItemElement, defineCustomElement as defineCbpMenuItem } from '@cbpds/web-components/dist/components/cbp-menu-item.js';
+import { CbpMulticol as CbpMulticolElement, defineCustomElement as defineCbpMulticol } from '@cbpds/web-components/dist/components/cbp-multicol.js';
+import { CbpNavItem as CbpNavItemElement, defineCustomElement as defineCbpNavItem } from '@cbpds/web-components/dist/components/cbp-nav-item.js';
+import { CbpNotice as CbpNoticeElement, defineCustomElement as defineCbpNotice } from '@cbpds/web-components/dist/components/cbp-notice.js';
+import { CbpPagination as CbpPaginationElement, defineCustomElement as defineCbpPagination } from '@cbpds/web-components/dist/components/cbp-pagination.js';
+import { CbpPanel as CbpPanelElement, defineCustomElement as defineCbpPanel } from '@cbpds/web-components/dist/components/cbp-panel.js';
+import { CbpPopover as CbpPopoverElement, defineCustomElement as defineCbpPopover } from '@cbpds/web-components/dist/components/cbp-popover.js';
+import { CbpRadio as CbpRadioElement, defineCustomElement as defineCbpRadio } from '@cbpds/web-components/dist/components/cbp-radio.js';
+import { CbpResizeObserver as CbpResizeObserverElement, defineCustomElement as defineCbpResizeObserver } from '@cbpds/web-components/dist/components/cbp-resize-observer.js';
+import { CbpSection as CbpSectionElement, defineCustomElement as defineCbpSection } from '@cbpds/web-components/dist/components/cbp-section.js';
+import { CbpSecurityBanner as CbpSecurityBannerElement, defineCustomElement as defineCbpSecurityBanner } from '@cbpds/web-components/dist/components/cbp-security-banner.js';
+import { CbpSegmentedButtonGroup as CbpSegmentedButtonGroupElement, defineCustomElement as defineCbpSegmentedButtonGroup } from '@cbpds/web-components/dist/components/cbp-segmented-button-group.js';
+import { CbpSkipNav as CbpSkipNavElement, defineCustomElement as defineCbpSkipNav } from '@cbpds/web-components/dist/components/cbp-skip-nav.js';
+import { CbpSlider as CbpSliderElement, defineCustomElement as defineCbpSlider } from '@cbpds/web-components/dist/components/cbp-slider.js';
+import { CbpStructuredList as CbpStructuredListElement, defineCustomElement as defineCbpStructuredList } from '@cbpds/web-components/dist/components/cbp-structured-list.js';
+import { CbpStructuredListItem as CbpStructuredListItemElement, defineCustomElement as defineCbpStructuredListItem } from '@cbpds/web-components/dist/components/cbp-structured-list-item.js';
+import { CbpSubnav as CbpSubnavElement, defineCustomElement as defineCbpSubnav } from '@cbpds/web-components/dist/components/cbp-subnav.js';
+import { CbpSubnavItem as CbpSubnavItemElement, defineCustomElement as defineCbpSubnavItem } from '@cbpds/web-components/dist/components/cbp-subnav-item.js';
+import { CbpTab as CbpTabElement, defineCustomElement as defineCbpTab } from '@cbpds/web-components/dist/components/cbp-tab.js';
+import { CbpTabPanel as CbpTabPanelElement, defineCustomElement as defineCbpTabPanel } from '@cbpds/web-components/dist/components/cbp-tab-panel.js';
+import { CbpTable as CbpTableElement, defineCustomElement as defineCbpTable } from '@cbpds/web-components/dist/components/cbp-table.js';
+import { CbpTabs as CbpTabsElement, defineCustomElement as defineCbpTabs } from '@cbpds/web-components/dist/components/cbp-tabs.js';
+import { CbpTag as CbpTagElement, defineCustomElement as defineCbpTag } from '@cbpds/web-components/dist/components/cbp-tag.js';
+import { CbpToast as CbpToastElement, defineCustomElement as defineCbpToast } from '@cbpds/web-components/dist/components/cbp-toast.js';
+import { CbpToastContainer as CbpToastContainerElement, defineCustomElement as defineCbpToastContainer } from '@cbpds/web-components/dist/components/cbp-toast-container.js';
+import { CbpToggle as CbpToggleElement, defineCustomElement as defineCbpToggle } from '@cbpds/web-components/dist/components/cbp-toggle.js';
+import { CbpTooltip as CbpTooltipElement, defineCustomElement as defineCbpTooltip } from '@cbpds/web-components/dist/components/cbp-tooltip.js';
+import { CbpTreeview as CbpTreeviewElement, defineCustomElement as defineCbpTreeview } from '@cbpds/web-components/dist/components/cbp-treeview.js';
+import { CbpTreeviewItem as CbpTreeviewItemElement, defineCustomElement as defineCbpTreeviewItem } from '@cbpds/web-components/dist/components/cbp-treeview-item.js';
+import { CbpTypography as CbpTypographyElement, defineCustomElement as defineCbpTypography } from '@cbpds/web-components/dist/components/cbp-typography.js';
+import { CbpUniversalHeader as CbpUniversalHeaderElement, defineCustomElement as defineCbpUniversalHeader } from '@cbpds/web-components/dist/components/cbp-universal-header.js';
+import { CbpUsaBanner as CbpUsaBannerElement, defineCustomElement as defineCbpUsaBanner } from '@cbpds/web-components/dist/components/cbp-usa-banner.js';
+import type { CbpAccordionItemCustomEvent, CbpAppHeaderCustomEvent, CbpBannerCustomEvent, CbpButtonCustomEvent, CbpCheckboxCustomEvent, CbpChipCustomEvent, CbpCodeSnippetCustomEvent, CbpDialogCustomEvent, CbpDotIndicatorCustomEvent, CbpDrawerCustomEvent, CbpDropdownCustomEvent, CbpDropdownItemCustomEvent, CbpExpandCustomEvent, CbpFileInputCustomEvent, CbpFormCustomEvent, CbpFormFieldCustomEvent, CbpHideCustomEvent, CbpLinkCustomEvent, CbpListboxCustomEvent, CbpMenuCustomEvent, CbpMenuItemCustomEvent, CbpNavItemCustomEvent, CbpPaginationCustomEvent, CbpRadioCustomEvent, CbpResizeObserverCustomEvent, CbpSegmentedButtonGroupCustomEvent, CbpSliderCustomEvent, CbpSubnavItemCustomEvent, CbpTabCustomEvent, CbpTableCustomEvent, CbpToggleCustomEvent, CbpTreeviewCustomEvent, CbpTreeviewItemCustomEvent } from '@cbpds/web-components';
+import type { StencilReactComponent, EventName } from '@stencil/react-output-target/runtime';
 
-type CbpAccordionEvents = NonNullable<unknown>;
+export type CbpAccordionEvents = NonNullable<unknown>;
 
-export const CbpAccordion: StencilReactComponent<CbpAccordionElement, CbpAccordionEvents> = /*@__PURE__*/ createComponent<CbpAccordionElement, CbpAccordionEvents>({
+export const CbpAccordion: StencilReactComponent<CbpAccordionElement, CbpAccordionEvents, Components.CbpAccordion> = /*@__PURE__*/ createComponent<CbpAccordionElement, CbpAccordionEvents, Components.CbpAccordion>({
     tagName: 'cbp-accordion',
     elementClass: CbpAccordionElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpAccordionEvents,
-    defineCustomElement: defineCbpAccordion
+    defineCustomElement: defineCbpAccordion,
 });
 
-type CbpAccordionItemEvents = { onAccordionItemClick: EventName<CustomEvent<any>> };
+export type CbpAccordionItemEvents = {
+  onAccordionItemClick: EventName<CbpAccordionItemCustomEvent<any>>
+};
 
-export const CbpAccordionItem: StencilReactComponent<CbpAccordionItemElement, CbpAccordionItemEvents> = /*@__PURE__*/ createComponent<CbpAccordionItemElement, CbpAccordionItemEvents>({
+export const CbpAccordionItem: StencilReactComponent<CbpAccordionItemElement, CbpAccordionItemEvents, Components.CbpAccordionItem> = /*@__PURE__*/ createComponent<CbpAccordionItemElement, CbpAccordionItemEvents, Components.CbpAccordionItem>({
     tagName: 'cbp-accordion-item',
     elementClass: CbpAccordionItemElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
-    events: { onAccordionItemClick: 'accordionItemClick' } as CbpAccordionItemEvents,
-    defineCustomElement: defineCbpAccordionItem
+    events: {
+      onAccordionItemClick: 'accordionItemClick'
+    } as CbpAccordionItemEvents,
+    defineCustomElement: defineCbpAccordionItem,
 });
 
-type CbpActionBarEvents = NonNullable<unknown>;
+export type CbpActionBarEvents = NonNullable<unknown>;
 
-export const CbpActionBar: StencilReactComponent<CbpActionBarElement, CbpActionBarEvents> = /*@__PURE__*/ createComponent<CbpActionBarElement, CbpActionBarEvents>({
+export const CbpActionBar: StencilReactComponent<CbpActionBarElement, CbpActionBarEvents, Components.CbpActionBar> = /*@__PURE__*/ createComponent<CbpActionBarElement, CbpActionBarEvents, Components.CbpActionBar>({
     tagName: 'cbp-action-bar',
     elementClass: CbpActionBarElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpActionBarEvents,
-    defineCustomElement: defineCbpActionBar
+    defineCustomElement: defineCbpActionBar,
 });
 
-type CbpAppEvents = NonNullable<unknown>;
+export type CbpAppEvents = NonNullable<unknown>;
 
-export const CbpApp: StencilReactComponent<CbpAppElement, CbpAppEvents> = /*@__PURE__*/ createComponent<CbpAppElement, CbpAppEvents>({
+export const CbpApp: StencilReactComponent<CbpAppElement, CbpAppEvents, Components.CbpApp> = /*@__PURE__*/ createComponent<CbpAppElement, CbpAppEvents, Components.CbpApp>({
     tagName: 'cbp-app',
     elementClass: CbpAppElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpAppEvents,
-    defineCustomElement: defineCbpApp
+    defineCustomElement: defineCbpApp,
 });
 
-type CbpAppHeaderEvents = NonNullable<unknown>;
+export type CbpAppHeaderEvents = {
+  onSearchInput: EventName<CbpAppHeaderCustomEvent<any>>,
+  onSearchSubmit: EventName<CbpAppHeaderCustomEvent<any>>
+};
 
-export const CbpAppHeader: StencilReactComponent<CbpAppHeaderElement, CbpAppHeaderEvents> = /*@__PURE__*/ createComponent<CbpAppHeaderElement, CbpAppHeaderEvents>({
+export const CbpAppHeader: StencilReactComponent<CbpAppHeaderElement, CbpAppHeaderEvents, Components.CbpAppHeader> = /*@__PURE__*/ createComponent<CbpAppHeaderElement, CbpAppHeaderEvents, Components.CbpAppHeader>({
     tagName: 'cbp-app-header',
     elementClass: CbpAppHeaderElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
-    events: {} as CbpAppHeaderEvents,
-    defineCustomElement: defineCbpAppHeader
+    events: {
+      onSearchInput: 'searchInput',
+      onSearchSubmit: 'searchSubmit'
+    } as CbpAppHeaderEvents,
+    defineCustomElement: defineCbpAppHeader,
 });
 
-type CbpBadgeEvents = NonNullable<unknown>;
+export type CbpBadgeEvents = NonNullable<unknown>;
 
-export const CbpBadge: StencilReactComponent<CbpBadgeElement, CbpBadgeEvents> = /*@__PURE__*/ createComponent<CbpBadgeElement, CbpBadgeEvents>({
+export const CbpBadge: StencilReactComponent<CbpBadgeElement, CbpBadgeEvents, Components.CbpBadge> = /*@__PURE__*/ createComponent<CbpBadgeElement, CbpBadgeEvents, Components.CbpBadge>({
     tagName: 'cbp-badge',
     elementClass: CbpBadgeElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpBadgeEvents,
-    defineCustomElement: defineCbpBadge
+    defineCustomElement: defineCbpBadge,
 });
 
-type CbpBannerEvents = { onBannerDismiss: EventName<CustomEvent<any>> };
+export type CbpBannerEvents = {
+  onBannerDismiss: EventName<CbpBannerCustomEvent<any>>
+};
 
-export const CbpBanner: StencilReactComponent<CbpBannerElement, CbpBannerEvents> = /*@__PURE__*/ createComponent<CbpBannerElement, CbpBannerEvents>({
+export const CbpBanner: StencilReactComponent<CbpBannerElement, CbpBannerEvents, Components.CbpBanner> = /*@__PURE__*/ createComponent<CbpBannerElement, CbpBannerEvents, Components.CbpBanner>({
     tagName: 'cbp-banner',
     elementClass: CbpBannerElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
-    events: { onBannerDismiss: 'bannerDismiss' } as CbpBannerEvents,
-    defineCustomElement: defineCbpBanner
+    events: {
+      onBannerDismiss: 'bannerDismiss'
+    } as CbpBannerEvents,
+    defineCustomElement: defineCbpBanner,
 });
 
-type CbpBreadcrumbEvents = NonNullable<unknown>;
+export type CbpBreadcrumbEvents = NonNullable<unknown>;
 
-export const CbpBreadcrumb: StencilReactComponent<CbpBreadcrumbElement, CbpBreadcrumbEvents> = /*@__PURE__*/ createComponent<CbpBreadcrumbElement, CbpBreadcrumbEvents>({
+export const CbpBreadcrumb: StencilReactComponent<CbpBreadcrumbElement, CbpBreadcrumbEvents, Components.CbpBreadcrumb> = /*@__PURE__*/ createComponent<CbpBreadcrumbElement, CbpBreadcrumbEvents, Components.CbpBreadcrumb>({
     tagName: 'cbp-breadcrumb',
     elementClass: CbpBreadcrumbElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpBreadcrumbEvents,
-    defineCustomElement: defineCbpBreadcrumb
+    defineCustomElement: defineCbpBreadcrumb,
 });
 
-type CbpButtonEvents = {
-    onButtonClick: EventName<CustomEvent<any>>,
-    onComponentLoad: EventName<CustomEvent<any>>
+export type CbpButtonEvents = {
+  onButtonClick: EventName<CbpButtonCustomEvent<any>>,
+  onComponentLoad: EventName<CbpButtonCustomEvent<any>>
 };
 
-export const CbpButton: StencilReactComponent<CbpButtonElement, CbpButtonEvents> = /*@__PURE__*/ createComponent<CbpButtonElement, CbpButtonEvents>({
+export const CbpButton: StencilReactComponent<CbpButtonElement, CbpButtonEvents, Components.CbpButton> = /*@__PURE__*/ createComponent<CbpButtonElement, CbpButtonEvents, Components.CbpButton>({
     tagName: 'cbp-button',
     elementClass: CbpButtonElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {
-        onButtonClick: 'buttonClick',
-        onComponentLoad: 'componentLoad'
+      onButtonClick: 'buttonClick',
+      onComponentLoad: 'componentLoad'
     } as CbpButtonEvents,
-    defineCustomElement: defineCbpButton
+    defineCustomElement: defineCbpButton,
 });
 
-type CbpCardEvents = NonNullable<unknown>;
+export type CbpCardEvents = NonNullable<unknown>;
 
-export const CbpCard: StencilReactComponent<CbpCardElement, CbpCardEvents> = /*@__PURE__*/ createComponent<CbpCardElement, CbpCardEvents>({
+export const CbpCard: StencilReactComponent<CbpCardElement, CbpCardEvents, Components.CbpCard> = /*@__PURE__*/ createComponent<CbpCardElement, CbpCardEvents, Components.CbpCard>({
     tagName: 'cbp-card',
     elementClass: CbpCardElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpCardEvents,
-    defineCustomElement: defineCbpCard
+    defineCustomElement: defineCbpCard,
 });
 
-type CbpCheckboxEvents = { onStateChanged: EventName<CustomEvent<any>> };
+export type CbpCarouselEvents = NonNullable<unknown>;
 
-export const CbpCheckbox: StencilReactComponent<CbpCheckboxElement, CbpCheckboxEvents> = /*@__PURE__*/ createComponent<CbpCheckboxElement, CbpCheckboxEvents>({
+export const CbpCarousel: StencilReactComponent<CbpCarouselElement, CbpCarouselEvents, Components.CbpCarousel> = /*@__PURE__*/ createComponent<CbpCarouselElement, CbpCarouselEvents, Components.CbpCarousel>({
+    tagName: 'cbp-carousel',
+    elementClass: CbpCarouselElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpCarouselEvents,
+    defineCustomElement: defineCbpCarousel,
+});
+
+export type CbpCarouselItemEvents = NonNullable<unknown>;
+
+export const CbpCarouselItem: StencilReactComponent<CbpCarouselItemElement, CbpCarouselItemEvents, Components.CbpCarouselItem> = /*@__PURE__*/ createComponent<CbpCarouselItemElement, CbpCarouselItemEvents, Components.CbpCarouselItem>({
+    tagName: 'cbp-carousel-item',
+    elementClass: CbpCarouselItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpCarouselItemEvents,
+    defineCustomElement: defineCbpCarouselItem,
+});
+
+export type CbpCheckboxEvents = {
+  onStateChanged: EventName<CbpCheckboxCustomEvent<any>>
+};
+
+export const CbpCheckbox: StencilReactComponent<CbpCheckboxElement, CbpCheckboxEvents, Components.CbpCheckbox> = /*@__PURE__*/ createComponent<CbpCheckboxElement, CbpCheckboxEvents, Components.CbpCheckbox>({
     tagName: 'cbp-checkbox',
     elementClass: CbpCheckboxElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
-    events: { onStateChanged: 'stateChanged' } as CbpCheckboxEvents,
-    defineCustomElement: defineCbpCheckbox
+    events: {
+      onStateChanged: 'stateChanged'
+    } as CbpCheckboxEvents,
+    defineCustomElement: defineCbpCheckbox,
 });
 
-type CbpChipEvents = { onChipClick: EventName<CustomEvent<any>> };
+export type CbpChipEvents = {
+  onChipClick: EventName<CbpChipCustomEvent<any>>
+};
 
-export const CbpChip: StencilReactComponent<CbpChipElement, CbpChipEvents> = /*@__PURE__*/ createComponent<CbpChipElement, CbpChipEvents>({
+export const CbpChip: StencilReactComponent<CbpChipElement, CbpChipEvents, Components.CbpChip> = /*@__PURE__*/ createComponent<CbpChipElement, CbpChipEvents, Components.CbpChip>({
     tagName: 'cbp-chip',
     elementClass: CbpChipElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
-    events: { onChipClick: 'chipClick' } as CbpChipEvents,
-    defineCustomElement: defineCbpChip
+    events: {
+      onChipClick: 'chipClick'
+    } as CbpChipEvents,
+    defineCustomElement: defineCbpChip,
 });
 
-type CbpContainerEvents = NonNullable<unknown>;
+export type CbpCodeSnippetEvents = {
+  onCopyTextClick: EventName<CbpCodeSnippetCustomEvent<any>>,
+  onToggleShowAllClick: EventName<CbpCodeSnippetCustomEvent<any>>
+};
 
-export const CbpContainer: StencilReactComponent<CbpContainerElement, CbpContainerEvents> = /*@__PURE__*/ createComponent<CbpContainerElement, CbpContainerEvents>({
+export const CbpCodeSnippet: StencilReactComponent<CbpCodeSnippetElement, CbpCodeSnippetEvents, Components.CbpCodeSnippet> = /*@__PURE__*/ createComponent<CbpCodeSnippetElement, CbpCodeSnippetEvents, Components.CbpCodeSnippet>({
+    tagName: 'cbp-code-snippet',
+    elementClass: CbpCodeSnippetElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onCopyTextClick: 'copyTextClick',
+      onToggleShowAllClick: 'toggleShowAllClick'
+    } as CbpCodeSnippetEvents,
+    defineCustomElement: defineCbpCodeSnippet,
+});
+
+export type CbpContainerEvents = NonNullable<unknown>;
+
+export const CbpContainer: StencilReactComponent<CbpContainerElement, CbpContainerEvents, Components.CbpContainer> = /*@__PURE__*/ createComponent<CbpContainerElement, CbpContainerEvents, Components.CbpContainer>({
     tagName: 'cbp-container',
     elementClass: CbpContainerElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpContainerEvents,
-    defineCustomElement: defineCbpContainer
+    defineCustomElement: defineCbpContainer,
 });
 
-type CbpDialogEvents = {
-    onDialogOpen: EventName<CustomEvent<any>>,
-    onDialogClose: EventName<CustomEvent<any>>
+export type CbpDialogEvents = {
+  onDialogOpen: EventName<CbpDialogCustomEvent<any>>,
+  onDialogClose: EventName<CbpDialogCustomEvent<any>>
 };
 
-export const CbpDialog: StencilReactComponent<CbpDialogElement, CbpDialogEvents> = /*@__PURE__*/ createComponent<CbpDialogElement, CbpDialogEvents>({
+export const CbpDialog: StencilReactComponent<CbpDialogElement, CbpDialogEvents, Components.CbpDialog> = /*@__PURE__*/ createComponent<CbpDialogElement, CbpDialogEvents, Components.CbpDialog>({
     tagName: 'cbp-dialog',
     elementClass: CbpDialogElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {
-        onDialogOpen: 'dialogOpen',
-        onDialogClose: 'dialogClose'
+      onDialogOpen: 'dialogOpen',
+      onDialogClose: 'dialogClose'
     } as CbpDialogEvents,
-    defineCustomElement: defineCbpDialog
+    defineCustomElement: defineCbpDialog,
 });
 
-type CbpDrawerEvents = {
-    onDrawerOpen: EventName<CustomEvent<any>>,
-    onDrawerClose: EventName<CustomEvent<any>>
+export type CbpDotIndicatorEvents = {
+  onNavigateCollection: EventName<CbpDotIndicatorCustomEvent<any>>
 };
 
-export const CbpDrawer: StencilReactComponent<CbpDrawerElement, CbpDrawerEvents> = /*@__PURE__*/ createComponent<CbpDrawerElement, CbpDrawerEvents>({
+export const CbpDotIndicator: StencilReactComponent<CbpDotIndicatorElement, CbpDotIndicatorEvents, Components.CbpDotIndicator> = /*@__PURE__*/ createComponent<CbpDotIndicatorElement, CbpDotIndicatorEvents, Components.CbpDotIndicator>({
+    tagName: 'cbp-dot-indicator',
+    elementClass: CbpDotIndicatorElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onNavigateCollection: 'navigateCollection'
+    } as CbpDotIndicatorEvents,
+    defineCustomElement: defineCbpDotIndicator,
+});
+
+export type CbpDrawerEvents = {
+  onDrawerOpen: EventName<CbpDrawerCustomEvent<any>>,
+  onDrawerClose: EventName<CbpDrawerCustomEvent<any>>
+};
+
+export const CbpDrawer: StencilReactComponent<CbpDrawerElement, CbpDrawerEvents, Components.CbpDrawer> = /*@__PURE__*/ createComponent<CbpDrawerElement, CbpDrawerEvents, Components.CbpDrawer>({
     tagName: 'cbp-drawer',
     elementClass: CbpDrawerElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {
-        onDrawerOpen: 'drawerOpen',
-        onDrawerClose: 'drawerClose'
+      onDrawerOpen: 'drawerOpen',
+      onDrawerClose: 'drawerClose'
     } as CbpDrawerEvents,
-    defineCustomElement: defineCbpDrawer
+    defineCustomElement: defineCbpDrawer,
 });
 
-type CbpDropdownEvents = { onValueChange: EventName<CustomEvent<any>> };
-
-export const CbpDropdown: StencilReactComponent<CbpDropdownElement, CbpDropdownEvents> = /*@__PURE__*/ createComponent<CbpDropdownElement, CbpDropdownEvents>({
-    tagName: 'cbp-dropdown',
-    elementClass: CbpDropdownElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onValueChange: 'valueChange' } as CbpDropdownEvents,
-    defineCustomElement: defineCbpDropdown
-});
-
-type CbpDropdownItemEvents = { onDropdownItemClick: EventName<CustomEvent<any>> };
-
-export const CbpDropdownItem: StencilReactComponent<CbpDropdownItemElement, CbpDropdownItemEvents> = /*@__PURE__*/ createComponent<CbpDropdownItemElement, CbpDropdownItemEvents>({
-    tagName: 'cbp-dropdown-item',
-    elementClass: CbpDropdownItemElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onDropdownItemClick: 'dropdownItemClick' } as CbpDropdownItemEvents,
-    defineCustomElement: defineCbpDropdownItem
-});
-
-type CbpExpandEvents = { onExpandClick: EventName<CustomEvent<any>> };
-
-export const CbpExpand: StencilReactComponent<CbpExpandElement, CbpExpandEvents> = /*@__PURE__*/ createComponent<CbpExpandElement, CbpExpandEvents>({
-    tagName: 'cbp-expand',
-    elementClass: CbpExpandElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onExpandClick: 'expandClick' } as CbpExpandEvents,
-    defineCustomElement: defineCbpExpand
-});
-
-type CbpFileInputEvents = { onValueChange: EventName<CustomEvent<any>> };
-
-export const CbpFileInput: StencilReactComponent<CbpFileInputElement, CbpFileInputEvents> = /*@__PURE__*/ createComponent<CbpFileInputElement, CbpFileInputEvents>({
-    tagName: 'cbp-file-input',
-    elementClass: CbpFileInputElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onValueChange: 'valueChange' } as CbpFileInputEvents,
-    defineCustomElement: defineCbpFileInput
-});
-
-type CbpFlexEvents = NonNullable<unknown>;
-
-export const CbpFlex: StencilReactComponent<CbpFlexElement, CbpFlexEvents> = /*@__PURE__*/ createComponent<CbpFlexElement, CbpFlexEvents>({
-    tagName: 'cbp-flex',
-    elementClass: CbpFlexElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpFlexEvents,
-    defineCustomElement: defineCbpFlex
-});
-
-type CbpFlexItemEvents = NonNullable<unknown>;
-
-export const CbpFlexItem: StencilReactComponent<CbpFlexItemElement, CbpFlexItemEvents> = /*@__PURE__*/ createComponent<CbpFlexItemElement, CbpFlexItemEvents>({
-    tagName: 'cbp-flex-item',
-    elementClass: CbpFlexItemElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpFlexItemEvents,
-    defineCustomElement: defineCbpFlexItem
-});
-
-type CbpFooterEvents = NonNullable<unknown>;
-
-export const CbpFooter: StencilReactComponent<CbpFooterElement, CbpFooterEvents> = /*@__PURE__*/ createComponent<CbpFooterElement, CbpFooterEvents>({
-    tagName: 'cbp-footer',
-    elementClass: CbpFooterElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpFooterEvents,
-    defineCustomElement: defineCbpFooter
-});
-
-type CbpFormFieldEvents = { onValueChange: EventName<CustomEvent<any>> };
-
-export const CbpFormField: StencilReactComponent<CbpFormFieldElement, CbpFormFieldEvents> = /*@__PURE__*/ createComponent<CbpFormFieldElement, CbpFormFieldEvents>({
-    tagName: 'cbp-form-field',
-    elementClass: CbpFormFieldElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onValueChange: 'valueChange' } as CbpFormFieldEvents,
-    defineCustomElement: defineCbpFormField
-});
-
-type CbpFormFieldWrapperEvents = NonNullable<unknown>;
-
-export const CbpFormFieldWrapper: StencilReactComponent<CbpFormFieldWrapperElement, CbpFormFieldWrapperEvents> = /*@__PURE__*/ createComponent<CbpFormFieldWrapperElement, CbpFormFieldWrapperEvents>({
-    tagName: 'cbp-form-field-wrapper',
-    elementClass: CbpFormFieldWrapperElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpFormFieldWrapperEvents,
-    defineCustomElement: defineCbpFormFieldWrapper
-});
-
-type CbpGridEvents = NonNullable<unknown>;
-
-export const CbpGrid: StencilReactComponent<CbpGridElement, CbpGridEvents> = /*@__PURE__*/ createComponent<CbpGridElement, CbpGridEvents>({
-    tagName: 'cbp-grid',
-    elementClass: CbpGridElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpGridEvents,
-    defineCustomElement: defineCbpGrid
-});
-
-type CbpGridItemEvents = NonNullable<unknown>;
-
-export const CbpGridItem: StencilReactComponent<CbpGridItemElement, CbpGridItemEvents> = /*@__PURE__*/ createComponent<CbpGridItemElement, CbpGridItemEvents>({
-    tagName: 'cbp-grid-item',
-    elementClass: CbpGridItemElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpGridItemEvents,
-    defineCustomElement: defineCbpGridItem
-});
-
-type CbpHideEvents = { onHideToggle: EventName<CustomEvent<any>> };
-
-export const CbpHide: StencilReactComponent<CbpHideElement, CbpHideEvents> = /*@__PURE__*/ createComponent<CbpHideElement, CbpHideEvents>({
-    tagName: 'cbp-hide',
-    elementClass: CbpHideElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onHideToggle: 'hideToggle' } as CbpHideEvents,
-    defineCustomElement: defineCbpHide
-});
-
-type CbpIconEvents = NonNullable<unknown>;
-
-export const CbpIcon: StencilReactComponent<CbpIconElement, CbpIconEvents> = /*@__PURE__*/ createComponent<CbpIconElement, CbpIconEvents>({
-    tagName: 'cbp-icon',
-    elementClass: CbpIconElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpIconEvents,
-    defineCustomElement: defineCbpIcon
-});
-
-type CbpLinkEvents = { onLinkClick: EventName<CustomEvent<any>> };
-
-export const CbpLink: StencilReactComponent<CbpLinkElement, CbpLinkEvents> = /*@__PURE__*/ createComponent<CbpLinkElement, CbpLinkEvents>({
-    tagName: 'cbp-link',
-    elementClass: CbpLinkElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onLinkClick: 'linkClick' } as CbpLinkEvents,
-    defineCustomElement: defineCbpLink
-});
-
-type CbpListEvents = NonNullable<unknown>;
-
-export const CbpList: StencilReactComponent<CbpListElement, CbpListEvents> = /*@__PURE__*/ createComponent<CbpListElement, CbpListEvents>({
-    tagName: 'cbp-list',
-    elementClass: CbpListElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpListEvents,
-    defineCustomElement: defineCbpList
-});
-
-type CbpLoaderEvents = NonNullable<unknown>;
-
-export const CbpLoader: StencilReactComponent<CbpLoaderElement, CbpLoaderEvents> = /*@__PURE__*/ createComponent<CbpLoaderElement, CbpLoaderEvents>({
-    tagName: 'cbp-loader',
-    elementClass: CbpLoaderElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpLoaderEvents,
-    defineCustomElement: defineCbpLoader
-});
-
-type CbpMulticolEvents = NonNullable<unknown>;
-
-export const CbpMulticol: StencilReactComponent<CbpMulticolElement, CbpMulticolEvents> = /*@__PURE__*/ createComponent<CbpMulticolElement, CbpMulticolEvents>({
-    tagName: 'cbp-multicol',
-    elementClass: CbpMulticolElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpMulticolEvents,
-    defineCustomElement: defineCbpMulticol
-});
-
-type CbpNavItemEvents = { onNavClicked: EventName<CustomEvent<any>> };
-
-export const CbpNavItem: StencilReactComponent<CbpNavItemElement, CbpNavItemEvents> = /*@__PURE__*/ createComponent<CbpNavItemElement, CbpNavItemEvents>({
-    tagName: 'cbp-nav-item',
-    elementClass: CbpNavItemElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onNavClicked: 'navClicked' } as CbpNavItemEvents,
-    defineCustomElement: defineCbpNavItem
-});
-
-type CbpNoticeEvents = NonNullable<unknown>;
-
-export const CbpNotice: StencilReactComponent<CbpNoticeElement, CbpNoticeEvents> = /*@__PURE__*/ createComponent<CbpNoticeElement, CbpNoticeEvents>({
-    tagName: 'cbp-notice',
-    elementClass: CbpNoticeElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpNoticeEvents,
-    defineCustomElement: defineCbpNotice
-});
-
-type CbpPaginationEvents = { onPaginationChange: EventName<CustomEvent<any>> };
-
-export const CbpPagination: StencilReactComponent<CbpPaginationElement, CbpPaginationEvents> = /*@__PURE__*/ createComponent<CbpPaginationElement, CbpPaginationEvents>({
-    tagName: 'cbp-pagination',
-    elementClass: CbpPaginationElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onPaginationChange: 'paginationChange' } as CbpPaginationEvents,
-    defineCustomElement: defineCbpPagination
-});
-
-type CbpPanelEvents = NonNullable<unknown>;
-
-export const CbpPanel: StencilReactComponent<CbpPanelElement, CbpPanelEvents> = /*@__PURE__*/ createComponent<CbpPanelElement, CbpPanelEvents>({
-    tagName: 'cbp-panel',
-    elementClass: CbpPanelElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpPanelEvents,
-    defineCustomElement: defineCbpPanel
-});
-
-type CbpRadioEvents = { onStateChanged: EventName<CustomEvent<any>> };
-
-export const CbpRadio: StencilReactComponent<CbpRadioElement, CbpRadioEvents> = /*@__PURE__*/ createComponent<CbpRadioElement, CbpRadioEvents>({
-    tagName: 'cbp-radio',
-    elementClass: CbpRadioElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onStateChanged: 'stateChanged' } as CbpRadioEvents,
-    defineCustomElement: defineCbpRadio
-});
-
-type CbpResizeObserverEvents = { onResized: EventName<CustomEvent<any>> };
-
-export const CbpResizeObserver: StencilReactComponent<CbpResizeObserverElement, CbpResizeObserverEvents> = /*@__PURE__*/ createComponent<CbpResizeObserverElement, CbpResizeObserverEvents>({
-    tagName: 'cbp-resize-observer',
-    elementClass: CbpResizeObserverElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onResized: 'resized' } as CbpResizeObserverEvents,
-    defineCustomElement: defineCbpResizeObserver
-});
-
-type CbpSectionEvents = NonNullable<unknown>;
-
-export const CbpSection: StencilReactComponent<CbpSectionElement, CbpSectionEvents> = /*@__PURE__*/ createComponent<CbpSectionElement, CbpSectionEvents>({
-    tagName: 'cbp-section',
-    elementClass: CbpSectionElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpSectionEvents,
-    defineCustomElement: defineCbpSection
-});
-
-type CbpSegmentedButtonGroupEvents = { onSegmentedButtonGroupClick: EventName<CustomEvent<any>> };
-
-export const CbpSegmentedButtonGroup: StencilReactComponent<CbpSegmentedButtonGroupElement, CbpSegmentedButtonGroupEvents> = /*@__PURE__*/ createComponent<CbpSegmentedButtonGroupElement, CbpSegmentedButtonGroupEvents>({
-    tagName: 'cbp-segmented-button-group',
-    elementClass: CbpSegmentedButtonGroupElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onSegmentedButtonGroupClick: 'segmentedButtonGroupClick' } as CbpSegmentedButtonGroupEvents,
-    defineCustomElement: defineCbpSegmentedButtonGroup
-});
-
-type CbpSkipNavEvents = NonNullable<unknown>;
-
-export const CbpSkipNav: StencilReactComponent<CbpSkipNavElement, CbpSkipNavEvents> = /*@__PURE__*/ createComponent<CbpSkipNavElement, CbpSkipNavEvents>({
-    tagName: 'cbp-skip-nav',
-    elementClass: CbpSkipNavElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpSkipNavEvents,
-    defineCustomElement: defineCbpSkipNav
-});
-
-type CbpStructuredListEvents = NonNullable<unknown>;
-
-export const CbpStructuredList: StencilReactComponent<CbpStructuredListElement, CbpStructuredListEvents> = /*@__PURE__*/ createComponent<CbpStructuredListElement, CbpStructuredListEvents>({
-    tagName: 'cbp-structured-list',
-    elementClass: CbpStructuredListElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpStructuredListEvents,
-    defineCustomElement: defineCbpStructuredList
-});
-
-type CbpStructuredListItemEvents = NonNullable<unknown>;
-
-export const CbpStructuredListItem: StencilReactComponent<CbpStructuredListItemElement, CbpStructuredListItemEvents> = /*@__PURE__*/ createComponent<CbpStructuredListItemElement, CbpStructuredListItemEvents>({
-    tagName: 'cbp-structured-list-item',
-    elementClass: CbpStructuredListItemElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpStructuredListItemEvents,
-    defineCustomElement: defineCbpStructuredListItem
-});
-
-type CbpSubnavEvents = NonNullable<unknown>;
-
-export const CbpSubnav: StencilReactComponent<CbpSubnavElement, CbpSubnavEvents> = /*@__PURE__*/ createComponent<CbpSubnavElement, CbpSubnavEvents>({
-    tagName: 'cbp-subnav',
-    elementClass: CbpSubnavElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: {} as CbpSubnavEvents,
-    defineCustomElement: defineCbpSubnav
-});
-
-type CbpSubnavItemEvents = { onToggleSubnavClick: EventName<CustomEvent<any>> };
-
-export const CbpSubnavItem: StencilReactComponent<CbpSubnavItemElement, CbpSubnavItemEvents> = /*@__PURE__*/ createComponent<CbpSubnavItemElement, CbpSubnavItemEvents>({
-    tagName: 'cbp-subnav-item',
-    elementClass: CbpSubnavItemElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
-    react: React,
-    events: { onToggleSubnavClick: 'toggleSubnavClick' } as CbpSubnavItemEvents,
-    defineCustomElement: defineCbpSubnavItem
-});
-
-type CbpTabEvents = {
-    onTabLoaded: EventName<CustomEvent<any>>,
-    onTabClicked: EventName<CustomEvent<any>>
+export type CbpDropdownEvents = {
+  onValueChange: EventName<CbpDropdownCustomEvent<any>>,
+  onCreateItem: EventName<CbpDropdownCustomEvent<any>>,
+  onFilterKeypress: EventName<CbpDropdownCustomEvent<any>>,
+  onPopulateCombobox: EventName<CbpDropdownCustomEvent<any>>
 };
 
-export const CbpTab: StencilReactComponent<CbpTabElement, CbpTabEvents> = /*@__PURE__*/ createComponent<CbpTabElement, CbpTabEvents>({
-    tagName: 'cbp-tab',
-    elementClass: CbpTabElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+export const CbpDropdown: StencilReactComponent<CbpDropdownElement, CbpDropdownEvents, Components.CbpDropdown> = /*@__PURE__*/ createComponent<CbpDropdownElement, CbpDropdownEvents, Components.CbpDropdown>({
+    tagName: 'cbp-dropdown',
+    elementClass: CbpDropdownElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {
-        onTabLoaded: 'tabLoaded',
-        onTabClicked: 'tabClicked'
-    } as CbpTabEvents,
-    defineCustomElement: defineCbpTab
+      onValueChange: 'valueChange',
+      onCreateItem: 'createItem',
+      onFilterKeypress: 'filterKeypress',
+      onPopulateCombobox: 'populateCombobox'
+    } as CbpDropdownEvents,
+    defineCustomElement: defineCbpDropdown,
 });
 
-type CbpTabPanelEvents = NonNullable<unknown>;
+export type CbpDropdownItemEvents = {
+  onDropdownItemClick: EventName<CbpDropdownItemCustomEvent<any>>
+};
 
-export const CbpTabPanel: StencilReactComponent<CbpTabPanelElement, CbpTabPanelEvents> = /*@__PURE__*/ createComponent<CbpTabPanelElement, CbpTabPanelEvents>({
+export const CbpDropdownItem: StencilReactComponent<CbpDropdownItemElement, CbpDropdownItemEvents, Components.CbpDropdownItem> = /*@__PURE__*/ createComponent<CbpDropdownItemElement, CbpDropdownItemEvents, Components.CbpDropdownItem>({
+    tagName: 'cbp-dropdown-item',
+    elementClass: CbpDropdownItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onDropdownItemClick: 'dropdownItemClick'
+    } as CbpDropdownItemEvents,
+    defineCustomElement: defineCbpDropdownItem,
+});
+
+export type CbpExpandEvents = {
+  onExpandClick: EventName<CbpExpandCustomEvent<any>>
+};
+
+export const CbpExpand: StencilReactComponent<CbpExpandElement, CbpExpandEvents, Components.CbpExpand> = /*@__PURE__*/ createComponent<CbpExpandElement, CbpExpandEvents, Components.CbpExpand>({
+    tagName: 'cbp-expand',
+    elementClass: CbpExpandElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onExpandClick: 'expandClick'
+    } as CbpExpandEvents,
+    defineCustomElement: defineCbpExpand,
+});
+
+export type CbpFileInputEvents = {
+  onValueChange: EventName<CbpFileInputCustomEvent<any>>
+};
+
+export const CbpFileInput: StencilReactComponent<CbpFileInputElement, CbpFileInputEvents, Components.CbpFileInput> = /*@__PURE__*/ createComponent<CbpFileInputElement, CbpFileInputEvents, Components.CbpFileInput>({
+    tagName: 'cbp-file-input',
+    elementClass: CbpFileInputElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onValueChange: 'valueChange'
+    } as CbpFileInputEvents,
+    defineCustomElement: defineCbpFileInput,
+});
+
+export type CbpFlexEvents = NonNullable<unknown>;
+
+export const CbpFlex: StencilReactComponent<CbpFlexElement, CbpFlexEvents, Components.CbpFlex> = /*@__PURE__*/ createComponent<CbpFlexElement, CbpFlexEvents, Components.CbpFlex>({
+    tagName: 'cbp-flex',
+    elementClass: CbpFlexElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpFlexEvents,
+    defineCustomElement: defineCbpFlex,
+});
+
+export type CbpFlexItemEvents = NonNullable<unknown>;
+
+export const CbpFlexItem: StencilReactComponent<CbpFlexItemElement, CbpFlexItemEvents, Components.CbpFlexItem> = /*@__PURE__*/ createComponent<CbpFlexItemElement, CbpFlexItemEvents, Components.CbpFlexItem>({
+    tagName: 'cbp-flex-item',
+    elementClass: CbpFlexItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpFlexItemEvents,
+    defineCustomElement: defineCbpFlexItem,
+});
+
+export type CbpFloatingActionEvents = NonNullable<unknown>;
+
+export const CbpFloatingAction: StencilReactComponent<CbpFloatingActionElement, CbpFloatingActionEvents, Components.CbpFloatingAction> = /*@__PURE__*/ createComponent<CbpFloatingActionElement, CbpFloatingActionEvents, Components.CbpFloatingAction>({
+    tagName: 'cbp-floating-action',
+    elementClass: CbpFloatingActionElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpFloatingActionEvents,
+    defineCustomElement: defineCbpFloatingAction,
+});
+
+export type CbpFooterEvents = NonNullable<unknown>;
+
+export const CbpFooter: StencilReactComponent<CbpFooterElement, CbpFooterEvents, Components.CbpFooter> = /*@__PURE__*/ createComponent<CbpFooterElement, CbpFooterEvents, Components.CbpFooter>({
+    tagName: 'cbp-footer',
+    elementClass: CbpFooterElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpFooterEvents,
+    defineCustomElement: defineCbpFooter,
+});
+
+export type CbpFormEvents = {
+  onSuppressedSubmit: EventName<CbpFormCustomEvent<any>>
+};
+
+export const CbpForm: StencilReactComponent<CbpFormElement, CbpFormEvents, Components.CbpForm> = /*@__PURE__*/ createComponent<CbpFormElement, CbpFormEvents, Components.CbpForm>({
+    tagName: 'cbp-form',
+    elementClass: CbpFormElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onSuppressedSubmit: 'suppressedSubmit'
+    } as CbpFormEvents,
+    defineCustomElement: defineCbpForm,
+});
+
+export type CbpFormFieldEvents = {
+  onValueChange: EventName<CbpFormFieldCustomEvent<any>>
+};
+
+export const CbpFormField: StencilReactComponent<CbpFormFieldElement, CbpFormFieldEvents, Components.CbpFormField> = /*@__PURE__*/ createComponent<CbpFormFieldElement, CbpFormFieldEvents, Components.CbpFormField>({
+    tagName: 'cbp-form-field',
+    elementClass: CbpFormFieldElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onValueChange: 'valueChange'
+    } as CbpFormFieldEvents,
+    defineCustomElement: defineCbpFormField,
+});
+
+export type CbpFormFieldWrapperEvents = NonNullable<unknown>;
+
+export const CbpFormFieldWrapper: StencilReactComponent<CbpFormFieldWrapperElement, CbpFormFieldWrapperEvents, Components.CbpFormFieldWrapper> = /*@__PURE__*/ createComponent<CbpFormFieldWrapperElement, CbpFormFieldWrapperEvents, Components.CbpFormFieldWrapper>({
+    tagName: 'cbp-form-field-wrapper',
+    elementClass: CbpFormFieldWrapperElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpFormFieldWrapperEvents,
+    defineCustomElement: defineCbpFormFieldWrapper,
+});
+
+export type CbpGridEvents = NonNullable<unknown>;
+
+export const CbpGrid: StencilReactComponent<CbpGridElement, CbpGridEvents, Components.CbpGrid> = /*@__PURE__*/ createComponent<CbpGridElement, CbpGridEvents, Components.CbpGrid>({
+    tagName: 'cbp-grid',
+    elementClass: CbpGridElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpGridEvents,
+    defineCustomElement: defineCbpGrid,
+});
+
+export type CbpGridItemEvents = NonNullable<unknown>;
+
+export const CbpGridItem: StencilReactComponent<CbpGridItemElement, CbpGridItemEvents, Components.CbpGridItem> = /*@__PURE__*/ createComponent<CbpGridItemElement, CbpGridItemEvents, Components.CbpGridItem>({
+    tagName: 'cbp-grid-item',
+    elementClass: CbpGridItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpGridItemEvents,
+    defineCustomElement: defineCbpGridItem,
+});
+
+export type CbpHideEvents = {
+  onHideToggle: EventName<CbpHideCustomEvent<any>>
+};
+
+export const CbpHide: StencilReactComponent<CbpHideElement, CbpHideEvents, Components.CbpHide> = /*@__PURE__*/ createComponent<CbpHideElement, CbpHideEvents, Components.CbpHide>({
+    tagName: 'cbp-hide',
+    elementClass: CbpHideElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onHideToggle: 'hideToggle'
+    } as CbpHideEvents,
+    defineCustomElement: defineCbpHide,
+});
+
+export type CbpIconEvents = NonNullable<unknown>;
+
+export const CbpIcon: StencilReactComponent<CbpIconElement, CbpIconEvents, Components.CbpIcon> = /*@__PURE__*/ createComponent<CbpIconElement, CbpIconEvents, Components.CbpIcon>({
+    tagName: 'cbp-icon',
+    elementClass: CbpIconElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpIconEvents,
+    defineCustomElement: defineCbpIcon,
+});
+
+export type CbpLinkEvents = {
+  onLinkClick: EventName<CbpLinkCustomEvent<any>>
+};
+
+export const CbpLink: StencilReactComponent<CbpLinkElement, CbpLinkEvents, Components.CbpLink> = /*@__PURE__*/ createComponent<CbpLinkElement, CbpLinkEvents, Components.CbpLink>({
+    tagName: 'cbp-link',
+    elementClass: CbpLinkElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onLinkClick: 'linkClick'
+    } as CbpLinkEvents,
+    defineCustomElement: defineCbpLink,
+});
+
+export type CbpListEvents = NonNullable<unknown>;
+
+export const CbpList: StencilReactComponent<CbpListElement, CbpListEvents, Components.CbpList> = /*@__PURE__*/ createComponent<CbpListElement, CbpListEvents, Components.CbpList>({
+    tagName: 'cbp-list',
+    elementClass: CbpListElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpListEvents,
+    defineCustomElement: defineCbpList,
+});
+
+export type CbpListboxEvents = {
+  onUpdateListboxSuggestions: EventName<CbpListboxCustomEvent<any>>,
+  onValueChange: EventName<CbpListboxCustomEvent<any>>
+};
+
+export const CbpListbox: StencilReactComponent<CbpListboxElement, CbpListboxEvents, Components.CbpListbox> = /*@__PURE__*/ createComponent<CbpListboxElement, CbpListboxEvents, Components.CbpListbox>({
+    tagName: 'cbp-listbox',
+    elementClass: CbpListboxElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onUpdateListboxSuggestions: 'updateListboxSuggestions',
+      onValueChange: 'valueChange'
+    } as CbpListboxEvents,
+    defineCustomElement: defineCbpListbox,
+});
+
+export type CbpLoaderEvents = NonNullable<unknown>;
+
+export const CbpLoader: StencilReactComponent<CbpLoaderElement, CbpLoaderEvents, Components.CbpLoader> = /*@__PURE__*/ createComponent<CbpLoaderElement, CbpLoaderEvents, Components.CbpLoader>({
+    tagName: 'cbp-loader',
+    elementClass: CbpLoaderElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpLoaderEvents,
+    defineCustomElement: defineCbpLoader,
+});
+
+export type CbpMenuEvents = {
+  onToggleMenu: EventName<CbpMenuCustomEvent<any>>
+};
+
+export const CbpMenu: StencilReactComponent<CbpMenuElement, CbpMenuEvents, Components.CbpMenu> = /*@__PURE__*/ createComponent<CbpMenuElement, CbpMenuEvents, Components.CbpMenu>({
+    tagName: 'cbp-menu',
+    elementClass: CbpMenuElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onToggleMenu: 'toggleMenu'
+    } as CbpMenuEvents,
+    defineCustomElement: defineCbpMenu,
+});
+
+export type CbpMenuItemEvents = {
+  onMenuItemClick: EventName<CbpMenuItemCustomEvent<any>>
+};
+
+export const CbpMenuItem: StencilReactComponent<CbpMenuItemElement, CbpMenuItemEvents, Components.CbpMenuItem> = /*@__PURE__*/ createComponent<CbpMenuItemElement, CbpMenuItemEvents, Components.CbpMenuItem>({
+    tagName: 'cbp-menu-item',
+    elementClass: CbpMenuItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onMenuItemClick: 'menuItemClick'
+    } as CbpMenuItemEvents,
+    defineCustomElement: defineCbpMenuItem,
+});
+
+export type CbpMulticolEvents = NonNullable<unknown>;
+
+export const CbpMulticol: StencilReactComponent<CbpMulticolElement, CbpMulticolEvents, Components.CbpMulticol> = /*@__PURE__*/ createComponent<CbpMulticolElement, CbpMulticolEvents, Components.CbpMulticol>({
+    tagName: 'cbp-multicol',
+    elementClass: CbpMulticolElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpMulticolEvents,
+    defineCustomElement: defineCbpMulticol,
+});
+
+export type CbpNavItemEvents = {
+  onNavItemClick: EventName<CbpNavItemCustomEvent<any>>
+};
+
+export const CbpNavItem: StencilReactComponent<CbpNavItemElement, CbpNavItemEvents, Components.CbpNavItem> = /*@__PURE__*/ createComponent<CbpNavItemElement, CbpNavItemEvents, Components.CbpNavItem>({
+    tagName: 'cbp-nav-item',
+    elementClass: CbpNavItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onNavItemClick: 'navItemClick'
+    } as CbpNavItemEvents,
+    defineCustomElement: defineCbpNavItem,
+});
+
+export type CbpNoticeEvents = NonNullable<unknown>;
+
+export const CbpNotice: StencilReactComponent<CbpNoticeElement, CbpNoticeEvents, Components.CbpNotice> = /*@__PURE__*/ createComponent<CbpNoticeElement, CbpNoticeEvents, Components.CbpNotice>({
+    tagName: 'cbp-notice',
+    elementClass: CbpNoticeElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpNoticeEvents,
+    defineCustomElement: defineCbpNotice,
+});
+
+export type CbpPaginationEvents = {
+  onPaginationChange: EventName<CbpPaginationCustomEvent<any>>
+};
+
+export const CbpPagination: StencilReactComponent<CbpPaginationElement, CbpPaginationEvents, Components.CbpPagination> = /*@__PURE__*/ createComponent<CbpPaginationElement, CbpPaginationEvents, Components.CbpPagination>({
+    tagName: 'cbp-pagination',
+    elementClass: CbpPaginationElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onPaginationChange: 'paginationChange'
+    } as CbpPaginationEvents,
+    defineCustomElement: defineCbpPagination,
+});
+
+export type CbpPanelEvents = NonNullable<unknown>;
+
+export const CbpPanel: StencilReactComponent<CbpPanelElement, CbpPanelEvents, Components.CbpPanel> = /*@__PURE__*/ createComponent<CbpPanelElement, CbpPanelEvents, Components.CbpPanel>({
+    tagName: 'cbp-panel',
+    elementClass: CbpPanelElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpPanelEvents,
+    defineCustomElement: defineCbpPanel,
+});
+
+export type CbpPopoverEvents = NonNullable<unknown>;
+
+export const CbpPopover: StencilReactComponent<CbpPopoverElement, CbpPopoverEvents, Components.CbpPopover> = /*@__PURE__*/ createComponent<CbpPopoverElement, CbpPopoverEvents, Components.CbpPopover>({
+    tagName: 'cbp-popover',
+    elementClass: CbpPopoverElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpPopoverEvents,
+    defineCustomElement: defineCbpPopover,
+});
+
+export type CbpRadioEvents = {
+  onStateChanged: EventName<CbpRadioCustomEvent<any>>
+};
+
+export const CbpRadio: StencilReactComponent<CbpRadioElement, CbpRadioEvents, Components.CbpRadio> = /*@__PURE__*/ createComponent<CbpRadioElement, CbpRadioEvents, Components.CbpRadio>({
+    tagName: 'cbp-radio',
+    elementClass: CbpRadioElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onStateChanged: 'stateChanged'
+    } as CbpRadioEvents,
+    defineCustomElement: defineCbpRadio,
+});
+
+export type CbpResizeObserverEvents = {
+  onResized: EventName<CbpResizeObserverCustomEvent<any>>
+};
+
+export const CbpResizeObserver: StencilReactComponent<CbpResizeObserverElement, CbpResizeObserverEvents, Components.CbpResizeObserver> = /*@__PURE__*/ createComponent<CbpResizeObserverElement, CbpResizeObserverEvents, Components.CbpResizeObserver>({
+    tagName: 'cbp-resize-observer',
+    elementClass: CbpResizeObserverElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onResized: 'resized'
+    } as CbpResizeObserverEvents,
+    defineCustomElement: defineCbpResizeObserver,
+});
+
+export type CbpSectionEvents = NonNullable<unknown>;
+
+export const CbpSection: StencilReactComponent<CbpSectionElement, CbpSectionEvents, Components.CbpSection> = /*@__PURE__*/ createComponent<CbpSectionElement, CbpSectionEvents, Components.CbpSection>({
+    tagName: 'cbp-section',
+    elementClass: CbpSectionElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpSectionEvents,
+    defineCustomElement: defineCbpSection,
+});
+
+export type CbpSecurityBannerEvents = NonNullable<unknown>;
+
+export const CbpSecurityBanner: StencilReactComponent<CbpSecurityBannerElement, CbpSecurityBannerEvents, Components.CbpSecurityBanner> = /*@__PURE__*/ createComponent<CbpSecurityBannerElement, CbpSecurityBannerEvents, Components.CbpSecurityBanner>({
+    tagName: 'cbp-security-banner',
+    elementClass: CbpSecurityBannerElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpSecurityBannerEvents,
+    defineCustomElement: defineCbpSecurityBanner,
+});
+
+export type CbpSegmentedButtonGroupEvents = {
+  onSegmentedButtonGroupClick: EventName<CbpSegmentedButtonGroupCustomEvent<any>>
+};
+
+export const CbpSegmentedButtonGroup: StencilReactComponent<CbpSegmentedButtonGroupElement, CbpSegmentedButtonGroupEvents, Components.CbpSegmentedButtonGroup> = /*@__PURE__*/ createComponent<CbpSegmentedButtonGroupElement, CbpSegmentedButtonGroupEvents, Components.CbpSegmentedButtonGroup>({
+    tagName: 'cbp-segmented-button-group',
+    elementClass: CbpSegmentedButtonGroupElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onSegmentedButtonGroupClick: 'segmentedButtonGroupClick'
+    } as CbpSegmentedButtonGroupEvents,
+    defineCustomElement: defineCbpSegmentedButtonGroup,
+});
+
+export type CbpSkipNavEvents = NonNullable<unknown>;
+
+export const CbpSkipNav: StencilReactComponent<CbpSkipNavElement, CbpSkipNavEvents, Components.CbpSkipNav> = /*@__PURE__*/ createComponent<CbpSkipNavElement, CbpSkipNavEvents, Components.CbpSkipNav>({
+    tagName: 'cbp-skip-nav',
+    elementClass: CbpSkipNavElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpSkipNavEvents,
+    defineCustomElement: defineCbpSkipNav,
+});
+
+export type CbpSliderEvents = {
+  onValueChange: EventName<CbpSliderCustomEvent<any>>
+};
+
+export const CbpSlider: StencilReactComponent<CbpSliderElement, CbpSliderEvents, Components.CbpSlider> = /*@__PURE__*/ createComponent<CbpSliderElement, CbpSliderEvents, Components.CbpSlider>({
+    tagName: 'cbp-slider',
+    elementClass: CbpSliderElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onValueChange: 'valueChange'
+    } as CbpSliderEvents,
+    defineCustomElement: defineCbpSlider,
+});
+
+export type CbpStructuredListEvents = NonNullable<unknown>;
+
+export const CbpStructuredList: StencilReactComponent<CbpStructuredListElement, CbpStructuredListEvents, Components.CbpStructuredList> = /*@__PURE__*/ createComponent<CbpStructuredListElement, CbpStructuredListEvents, Components.CbpStructuredList>({
+    tagName: 'cbp-structured-list',
+    elementClass: CbpStructuredListElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpStructuredListEvents,
+    defineCustomElement: defineCbpStructuredList,
+});
+
+export type CbpStructuredListItemEvents = NonNullable<unknown>;
+
+export const CbpStructuredListItem: StencilReactComponent<CbpStructuredListItemElement, CbpStructuredListItemEvents, Components.CbpStructuredListItem> = /*@__PURE__*/ createComponent<CbpStructuredListItemElement, CbpStructuredListItemEvents, Components.CbpStructuredListItem>({
+    tagName: 'cbp-structured-list-item',
+    elementClass: CbpStructuredListItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpStructuredListItemEvents,
+    defineCustomElement: defineCbpStructuredListItem,
+});
+
+export type CbpSubnavEvents = NonNullable<unknown>;
+
+export const CbpSubnav: StencilReactComponent<CbpSubnavElement, CbpSubnavEvents, Components.CbpSubnav> = /*@__PURE__*/ createComponent<CbpSubnavElement, CbpSubnavEvents, Components.CbpSubnav>({
+    tagName: 'cbp-subnav',
+    elementClass: CbpSubnavElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpSubnavEvents,
+    defineCustomElement: defineCbpSubnav,
+});
+
+export type CbpSubnavItemEvents = {
+  onToggleSubnavItem: EventName<CbpSubnavItemCustomEvent<any>>,
+  onSubnavItemClick: EventName<CbpSubnavItemCustomEvent<any>>
+};
+
+export const CbpSubnavItem: StencilReactComponent<CbpSubnavItemElement, CbpSubnavItemEvents, Components.CbpSubnavItem> = /*@__PURE__*/ createComponent<CbpSubnavItemElement, CbpSubnavItemEvents, Components.CbpSubnavItem>({
+    tagName: 'cbp-subnav-item',
+    elementClass: CbpSubnavItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onToggleSubnavItem: 'toggleSubnavItem',
+      onSubnavItemClick: 'subnavItemClick'
+    } as CbpSubnavItemEvents,
+    defineCustomElement: defineCbpSubnavItem,
+});
+
+export type CbpTabEvents = {
+  onTabLoaded: EventName<CbpTabCustomEvent<any>>,
+  onTabClicked: EventName<CbpTabCustomEvent<any>>
+};
+
+export const CbpTab: StencilReactComponent<CbpTabElement, CbpTabEvents, Components.CbpTab, 'name'> = /*@__PURE__*/ createComponent<CbpTabElement, CbpTabEvents, Components.CbpTab, 'name'>({
+    tagName: 'cbp-tab',
+    elementClass: CbpTabElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onTabLoaded: 'tabLoaded',
+      onTabClicked: 'tabClicked'
+    } as CbpTabEvents,
+    defineCustomElement: defineCbpTab,
+});
+
+export type CbpTabPanelEvents = NonNullable<unknown>;
+
+export const CbpTabPanel: StencilReactComponent<CbpTabPanelElement, CbpTabPanelEvents, Components.CbpTabPanel, 'name'> = /*@__PURE__*/ createComponent<CbpTabPanelElement, CbpTabPanelEvents, Components.CbpTabPanel, 'name'>({
     tagName: 'cbp-tab-panel',
     elementClass: CbpTabPanelElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpTabPanelEvents,
-    defineCustomElement: defineCbpTabPanel
+    defineCustomElement: defineCbpTabPanel,
 });
 
-type CbpTableEvents = { onTablesorted: EventName<CustomEvent<any>> };
+export type CbpTableEvents = {
+  onTableSort: EventName<CbpTableCustomEvent<any>>
+};
 
-export const CbpTable: StencilReactComponent<CbpTableElement, CbpTableEvents> = /*@__PURE__*/ createComponent<CbpTableElement, CbpTableEvents>({
+export const CbpTable: StencilReactComponent<CbpTableElement, CbpTableEvents, Components.CbpTable> = /*@__PURE__*/ createComponent<CbpTableElement, CbpTableEvents, Components.CbpTable>({
     tagName: 'cbp-table',
     elementClass: CbpTableElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
-    events: { onTablesorted: 'tablesorted' } as CbpTableEvents,
-    defineCustomElement: defineCbpTable
+    events: {
+      onTableSort: 'tableSort'
+    } as CbpTableEvents,
+    defineCustomElement: defineCbpTable,
 });
 
-type CbpTabsEvents = NonNullable<unknown>;
+export type CbpTabsEvents = NonNullable<unknown>;
 
-export const CbpTabs: StencilReactComponent<CbpTabsElement, CbpTabsEvents> = /*@__PURE__*/ createComponent<CbpTabsElement, CbpTabsEvents>({
+export const CbpTabs: StencilReactComponent<CbpTabsElement, CbpTabsEvents, Components.CbpTabs> = /*@__PURE__*/ createComponent<CbpTabsElement, CbpTabsEvents, Components.CbpTabs>({
     tagName: 'cbp-tabs',
     elementClass: CbpTabsElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpTabsEvents,
-    defineCustomElement: defineCbpTabs
+    defineCustomElement: defineCbpTabs,
 });
 
-type CbpTagEvents = NonNullable<unknown>;
+export type CbpTagEvents = NonNullable<unknown>;
 
-export const CbpTag: StencilReactComponent<CbpTagElement, CbpTagEvents> = /*@__PURE__*/ createComponent<CbpTagElement, CbpTagEvents>({
+export const CbpTag: StencilReactComponent<CbpTagElement, CbpTagEvents, Components.CbpTag> = /*@__PURE__*/ createComponent<CbpTagElement, CbpTagEvents, Components.CbpTag>({
     tagName: 'cbp-tag',
     elementClass: CbpTagElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpTagEvents,
-    defineCustomElement: defineCbpTag
+    defineCustomElement: defineCbpTag,
 });
 
-type CbpToastEvents = NonNullable<unknown>;
+export type CbpToastEvents = NonNullable<unknown>;
 
-export const CbpToast: StencilReactComponent<CbpToastElement, CbpToastEvents> = /*@__PURE__*/ createComponent<CbpToastElement, CbpToastEvents>({
+export const CbpToast: StencilReactComponent<CbpToastElement, CbpToastEvents, Components.CbpToast> = /*@__PURE__*/ createComponent<CbpToastElement, CbpToastEvents, Components.CbpToast>({
     tagName: 'cbp-toast',
     elementClass: CbpToastElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpToastEvents,
-    defineCustomElement: defineCbpToast
+    defineCustomElement: defineCbpToast,
 });
 
-type CbpToggleEvents = { onToggleClick: EventName<CustomEvent<any>> };
+export type CbpToastContainerEvents = NonNullable<unknown>;
 
-export const CbpToggle: StencilReactComponent<CbpToggleElement, CbpToggleEvents> = /*@__PURE__*/ createComponent<CbpToggleElement, CbpToggleEvents>({
+export const CbpToastContainer: StencilReactComponent<CbpToastContainerElement, CbpToastContainerEvents, Components.CbpToastContainer> = /*@__PURE__*/ createComponent<CbpToastContainerElement, CbpToastContainerEvents, Components.CbpToastContainer>({
+    tagName: 'cbp-toast-container',
+    elementClass: CbpToastContainerElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {} as CbpToastContainerEvents,
+    defineCustomElement: defineCbpToastContainer,
+});
+
+export type CbpToggleEvents = {
+  onToggleClick: EventName<CbpToggleCustomEvent<any>>
+};
+
+export const CbpToggle: StencilReactComponent<CbpToggleElement, CbpToggleEvents, Components.CbpToggle> = /*@__PURE__*/ createComponent<CbpToggleElement, CbpToggleEvents, Components.CbpToggle>({
     tagName: 'cbp-toggle',
     elementClass: CbpToggleElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
-    events: { onToggleClick: 'toggleClick' } as CbpToggleEvents,
-    defineCustomElement: defineCbpToggle
+    events: {
+      onToggleClick: 'toggleClick'
+    } as CbpToggleEvents,
+    defineCustomElement: defineCbpToggle,
 });
 
-type CbpTooltipEvents = NonNullable<unknown>;
+export type CbpTooltipEvents = NonNullable<unknown>;
 
-export const CbpTooltip: StencilReactComponent<CbpTooltipElement, CbpTooltipEvents> = /*@__PURE__*/ createComponent<CbpTooltipElement, CbpTooltipEvents>({
+export const CbpTooltip: StencilReactComponent<CbpTooltipElement, CbpTooltipEvents, Components.CbpTooltip> = /*@__PURE__*/ createComponent<CbpTooltipElement, CbpTooltipEvents, Components.CbpTooltip>({
     tagName: 'cbp-tooltip',
     elementClass: CbpTooltipElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpTooltipEvents,
-    defineCustomElement: defineCbpTooltip
+    defineCustomElement: defineCbpTooltip,
 });
 
-type CbpTypographyEvents = NonNullable<unknown>;
+export type CbpTreeviewEvents = {
+  onValueChange: EventName<CbpTreeviewCustomEvent<any>>
+};
 
-export const CbpTypography: StencilReactComponent<CbpTypographyElement, CbpTypographyEvents> = /*@__PURE__*/ createComponent<CbpTypographyElement, CbpTypographyEvents>({
+export const CbpTreeview: StencilReactComponent<CbpTreeviewElement, CbpTreeviewEvents, Components.CbpTreeview> = /*@__PURE__*/ createComponent<CbpTreeviewElement, CbpTreeviewEvents, Components.CbpTreeview>({
+    tagName: 'cbp-treeview',
+    elementClass: CbpTreeviewElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onValueChange: 'valueChange'
+    } as CbpTreeviewEvents,
+    defineCustomElement: defineCbpTreeview,
+});
+
+export type CbpTreeviewItemEvents = {
+  onUpdateTreeviewItemParent: EventName<CbpTreeviewItemCustomEvent<any>>
+};
+
+export const CbpTreeviewItem: StencilReactComponent<CbpTreeviewItemElement, CbpTreeviewItemEvents, Components.CbpTreeviewItem> = /*@__PURE__*/ createComponent<CbpTreeviewItemElement, CbpTreeviewItemEvents, Components.CbpTreeviewItem>({
+    tagName: 'cbp-treeview-item',
+    elementClass: CbpTreeviewItemElement,
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
+    react: React,
+    events: {
+      onUpdateTreeviewItemParent: 'updateTreeviewItemParent'
+    } as CbpTreeviewItemEvents,
+    defineCustomElement: defineCbpTreeviewItem,
+});
+
+export type CbpTypographyEvents = NonNullable<unknown>;
+
+export const CbpTypography: StencilReactComponent<CbpTypographyElement, CbpTypographyEvents, Components.CbpTypography> = /*@__PURE__*/ createComponent<CbpTypographyElement, CbpTypographyEvents, Components.CbpTypography>({
     tagName: 'cbp-typography',
     elementClass: CbpTypographyElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpTypographyEvents,
-    defineCustomElement: defineCbpTypography
+    defineCustomElement: defineCbpTypography,
 });
 
-type CbpUniversalHeaderEvents = NonNullable<unknown>;
+export type CbpUniversalHeaderEvents = NonNullable<unknown>;
 
-export const CbpUniversalHeader: StencilReactComponent<CbpUniversalHeaderElement, CbpUniversalHeaderEvents> = /*@__PURE__*/ createComponent<CbpUniversalHeaderElement, CbpUniversalHeaderEvents>({
+export const CbpUniversalHeader: StencilReactComponent<CbpUniversalHeaderElement, CbpUniversalHeaderEvents, Components.CbpUniversalHeader> = /*@__PURE__*/ createComponent<CbpUniversalHeaderElement, CbpUniversalHeaderEvents, Components.CbpUniversalHeader>({
     tagName: 'cbp-universal-header',
     elementClass: CbpUniversalHeaderElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpUniversalHeaderEvents,
-    defineCustomElement: defineCbpUniversalHeader
+    defineCustomElement: defineCbpUniversalHeader,
 });
 
-type CbpUsaBannerEvents = NonNullable<unknown>;
+export type CbpUsaBannerEvents = NonNullable<unknown>;
 
-export const CbpUsaBanner: StencilReactComponent<CbpUsaBannerElement, CbpUsaBannerEvents> = /*@__PURE__*/ createComponent<CbpUsaBannerElement, CbpUsaBannerEvents>({
+export const CbpUsaBanner: StencilReactComponent<CbpUsaBannerElement, CbpUsaBannerEvents, Components.CbpUsaBanner> = /*@__PURE__*/ createComponent<CbpUsaBannerElement, CbpUsaBannerEvents, Components.CbpUsaBanner>({
     tagName: 'cbp-usa-banner',
     elementClass: CbpUsaBannerElement,
-    // @ts-ignore - React type of Stencil Output Target may differ from the React version used in the Nuxt.js project, this can be ignored.
+    // @ts-ignore - ignore potential React type mismatches between the Stencil Output Target and your project.
     react: React,
     events: {} as CbpUsaBannerEvents,
-    defineCustomElement: defineCbpUsaBanner
+    defineCustomElement: defineCbpUsaBanner,
 });
