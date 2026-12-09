@@ -4,6 +4,10 @@ This CHANGELOG.md tracks the updates to the web components package of the CBP de
 
 The React components are wrappers generated from this package and will share the same changes. Projects using React 19 may use the native web components without React wrappers.
 
+## [0.9.0-beta.7] 12-09-2026
+
+* Fix React components package (missing files) and update readme.md.
+
 ## [0.9.0-beta.6] 12-07-2026
 
 * Initial version of `cbp-popover` released.
