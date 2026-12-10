@@ -78,7 +78,10 @@ export class CbpCard {
               {this.variant !== 'banner' && <slot name="cbp-card-title" />}
                 <slot />
               </div>
-            <slot name="cbp-card-actions" />
+            { this.host.querySelector('[slot=cbp-card-actions]') &&
+              <slot name="cbp-card-actions" />
+            }
+
             </a>
         </Host>
       );
@@ -91,7 +94,9 @@ export class CbpCard {
                 {(this.variant !== 'banner') && <slot name="cbp-card-title" />}
                 <slot />
             </div>
-            {!this.interactive && <slot name="cbp-card-actions" />}
+            {!this.interactive && this.host.querySelector('[slot=cbp-card-actions]') &&
+              <slot name="cbp-card-actions" />
+            }
         </Host>
       )
     }
