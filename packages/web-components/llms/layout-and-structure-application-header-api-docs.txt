@@ -40,8 +40,8 @@ Type: `Promise<void>`
 | Slot | Description |
 | --- | --- |
 |  | The default slot usually contains only `cbp-nav-item` tags, but other content may also be included. |
-|  | cbp-home - The link to the home page containing the Application Name as link text should be placed within this named slot for the intended visual treatment. |
-|  | cbp-app-header-extras - Optional extra buttons/links that are right-aligned may be slotted within the app header but outside of the `nav` landmark. |
+| `"cbp-app-header-extras"` |  |
+| `"cbp-home"` |  |
 
 ## CSS Custom Properties
 

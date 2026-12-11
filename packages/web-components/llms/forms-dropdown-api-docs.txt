@@ -25,7 +25,7 @@ The Dropdown component offers an alternative to the native select element that c
 | `readonly` | `readonly` | Specifies that the field is readonly. Primarily controlled by the parent `cbp-form-field` component. | `boolean` | `false` |
 | `selectedLabel` | `selected-label` | Specifies the visible label on the dropdown control of the selected item. Primarily updated dynamically by the component. | `string` | `undefined` |
 | `sx` | `sx` | Supports adding inline styles (to the host) as an object. This property is not reactive. | `any` | `{}` |
-| `value` | `value` | Specifies the value of the hidden input holding the value (or barring one, the text label) of the selected item. Primarily updated dynamically by the component. | `any` | `''` |
+| `value` | `value` | Specifies the initial value of the component and hidden input holding the value (or barring one, the text label) of the selected item. If you must pass the value as a string via HTML attribute, you can escape any commas within the values by using an array-encoding format as a JSON string to represent multiple values in string format. If the value is passed as an array directly to the property, this is not necessary. This property is updated dynamically (as an array) as user interactions occur. | `any` | `''` |
 
 ## Events
 

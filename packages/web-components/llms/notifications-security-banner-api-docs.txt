@@ -2,15 +2,27 @@
 
 ## Overview
 
-The Security Banner displays at the top of a page to detail the highest security classification of content present on the page
+The Security Banner component is used to notify users if there is classified information on the page(s), and to communicate the classification level of information.
 
 ## Properties
 
 | Property | Attribute | Description | Type | Default |
 | --- | --- | --- | --- | --- |
-| `classification` | `classification` | Specifies the level of classification of the security banner | `"confidential" | "cui" | "unclassified"` | `'unclassified'` |
-| `open` | `open` | Sepcifies if the content of the security banner is visible | `boolean` | `false` |
-| `sx` | `sx` | Supports adding inline styles as an object | `any` | `{}` |
+| `classification` | `classification` | Specifies the level of classification of the security banner. | `"confidential" | "cui" | "unclassified"` | `'unclassified'` |
+| `open` | `open` | Specifies whether the content of the security banner is visible. This property is managed internally. | `boolean` | `false` |
+| `sx` | `sx` | Supports adding inline styles as an object. | `any` | `{}` |
+
+## Slots
+
+| Slot | Description |
+| --- | --- |
+|  | The default slot |
+
+## CSS Custom Properties
+
+| Name | Description |
+| --- | --- |
+| `--cbp-security-banner-height` | 2rem; |
 
 ## Dependencies
 

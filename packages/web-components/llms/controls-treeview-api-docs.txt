@@ -16,6 +16,12 @@
 | --- | --- | --- |
 | `valueChange` | A custom event that rolls up all selected values and is emitted when any selectable item is changed. Only selectable items that have both a name and value specified will be included. If all items/checkboxes have the same name, specified by the `cbp-treeview`, then the values are returned as a simple array. If items/checkboxes have individually specified names, values are returned as an array of objects containing name-value pairs. | `CustomEvent<any>` |
 
+## Slots
+
+| Slot | Description |
+| --- | --- |
+|  | The default slot |
+
 ---
 
 # cbp-treeview-item
@@ -39,6 +45,13 @@
 | Event | Description | Type |
 | --- | --- | --- |
 | `updateTreeviewItemParent` | Custom event emitted to the parent treeview item to re-evaluate its checked/indeterminate state based on actions below it. | `CustomEvent<any>` |
+
+## Slots
+
+| Slot | Description |
+| --- | --- |
+|  | The default slot |
+| `"cbp-treeview-item-buttons"` |  |
 
 ## CSS Custom Properties
 

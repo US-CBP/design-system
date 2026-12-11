@@ -44,6 +44,7 @@ Type: `Promise<void>`
 | Slot | Description |
 | --- | --- |
 |  | Both the menu control and the menu items are slotted in the default slot. (The menu items are auto-slotting into their proper place). |
+| `"cbp-menu-items"` |  |
 
 ## CSS Custom Properties
 

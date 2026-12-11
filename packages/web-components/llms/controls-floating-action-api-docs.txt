@@ -10,6 +10,12 @@
 | `sx` | `sx` | Supports adding inline styles (to the host) as an object. This property is not reactive. | `any` | `{}` |
 | `top` | `top` | Sets the top position (in CSS units) of the floating action component within the viewport. | `string` | `undefined` |
 
+## Slots
+
+| Slot | Description |
+| --- | --- |
+|  | The default slot |
+
 ## CSS Custom Properties
 
 | Name | Description |
