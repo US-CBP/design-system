@@ -198,6 +198,7 @@ cbp-toggle {
     width: 100%;
   }
 
+  // The native checkbox is being reused as the toggle control
   input[type=checkbox] {
     all: unset;
     appearance: none;
@@ -237,7 +238,7 @@ cbp-toggle {
     }
     
     // default interactive states
-    &:hover {
+    &:hover:not(:disabled) {
       --cbp-toggle-color-bg: var(--cbp-toggle-color-bg-hover);
       --cbp-toggle-circle-color: var(--cbp-toggle-circle-color-hover);
       --cbp-toggle-circle-color-border: var(--cbp-toggle-circle-color-border-hover);
@@ -254,16 +255,24 @@ cbp-toggle {
     // On State ("selected" and circle to the right)
     &:checked {
       --cbp-toggle-custom-icon: var(--cbp-toggle-custom-icon-on);
-      --cbp-toggle-color-bg: var(--cbp-toggle-color-bg-selected);
-      --cbp-toggle-circle-color: var(--cbp-toggle-circle-color-selected);
-      --cbp-toggle-circle-color-border: var(--cbp-toggle-circle-color-border-selected);
-      
-      // The circle
-      &::before {
-        border-radius: var(--cbp-border-radius-circle);
-        background-color: var(--cbp-toggle-circle-color);
-        border: var(--cbp-toggle-circle-border-width) solid var(--cbp-toggle-circle-color-border);
-        margin-inline-start: calc(var(--cbp-toggle-control-width) - var(--cbp-toggle-circle-diameter) - var(--cbp-toggle-circle-inset));
+
+        // The circle
+        &::before {
+          margin-inline-start: calc(var(--cbp-toggle-control-width) - var(--cbp-toggle-circle-diameter) - var(--cbp-toggle-circle-inset));
+        }
+
+      // colors only if not disabled
+      &:not(:disabled) {
+        --cbp-toggle-color-bg: var(--cbp-toggle-color-bg-selected);
+        --cbp-toggle-circle-color: var(--cbp-toggle-circle-color-selected);
+        --cbp-toggle-circle-color-border: var(--cbp-toggle-circle-color-border-selected);
+        
+        // The circle
+        &::before {
+          //border-radius: var(--cbp-border-radius-circle);
+          background-color: var(--cbp-toggle-circle-color);
+          border: var(--cbp-toggle-circle-border-width) solid var(--cbp-toggle-circle-color-border);
+        }
       }
 
       // Optional custom icon
@@ -271,7 +280,7 @@ cbp-toggle {
         margin-inline: calc( ((var(--cbp-toggle-control-width) - var(--cbp-toggle-circle-diameter)) + var(--cbp-toggle-circle-inset)) * -1) var(--cbp-space-1x);
       }
   
-      &:hover {
+      &:hover:not(:disabled) {
         --cbp-toggle-circle-color: var(--cbp-toggle-circle-color-selected-hover);
         --cbp-toggle-circle-color-border: var(--cbp-toggle-circle-color-border-selected-hover);
       }
@@ -295,28 +304,29 @@ cbp-toggle {
   &:has(:disabled):hover {
     --cbp-toggle-color-bg: var(--cbp-toggle-color-bg-disabled);
     --cbp-toggle-color-bg-dark: var(--cbp-toggle-color-bg-disabled-dark);
-    --cbp-toggle-color-bg-selected: var(--cbp-toggle-color-bg-disabled);
-    --cbp-toggle-color-bg-selected-dark: var(--cbp-toggle-color-bg-disabled-dark);
+    //--cbp-toggle-color-bg-selected: var(--cbp-toggle-color-bg-disabled);
+    //--cbp-toggle-color-bg-selected-dark: var(--cbp-toggle-color-bg-disabled-dark);
     --cbp-toggle-circle-color: var(--cbp-toggle-circle-color-disabled);
     --cbp-toggle-circle-color-dark: var(--cbp-toggle-circle-color-disabled-dark);
-    --cbp-toggle-circle-color-selected: var(--cbp-toggle-circle-color-disabled);
-    --cbp-toggle-circle-color-selected-dark: var(--cbp-toggle-circle-color-disabled-dark);
+    //--cbp-toggle-circle-color-selected: var(--cbp-toggle-circle-color-disabled);
+    //--cbp-toggle-circle-color-selected-dark: var(--cbp-toggle-circle-color-disabled-dark);
     --cbp-toggle-circle-color-border: var(--cbp-toggle-circle-color-border-disabled);
     --cbp-toggle-circle-color-border-dark: var(--cbp-toggle-circle-color-border-disabled-dark);
-    --cbp-toggle-circle-color-border-selected: var(-cbp-toggle-circle-color-border-disabled);
-    --cbp-toggle-circle-color-border-selected-dark: var(--cbp-toggle-circle-color-border-disabled-dark);
+    //--cbp-toggle-circle-color-border-selected: var(-cbp-toggle-circle-color-border-disabled);
+    //--cbp-toggle-circle-color-border-selected-dark: var(--cbp-toggle-circle-color-border-disabled-dark);
+    
     // Just override the hover variables rather than try to filter them out
-    --cbp-toggle-color-bg-hover: var(--cbp-toggle-color-bg-disabled);
-    --cbp-toggle-color-bg-hover-dark: var(--cbp-toggle-color-bg-disabled-dark);
+    //--cbp-toggle-color-bg-hover: var(--cbp-toggle-color-bg-disabled);
+    //--cbp-toggle-color-bg-hover-dark: var(--cbp-toggle-color-bg-disabled-dark);
 
-    --cbp-toggle-circle-color-hover: var(--cbp-toggle-circle-color-disabled);
-    --cbp-toggle-circle-color-hover-dark: var(--cbp-toggle-circle-color-disabled-dark);
-    --cbp-toggle-circle-color-selected-hover: var(--cbp-toggle-circle-color-disabled);
-    --cbp-toggle-circle-color-selected-hover-dark: var(--cbp-toggle-circle-color-disabled-dark);
-    --cbp-toggle-circle-color-border-hover: var(--cbp-toggle-circle-color-border-disabled);
-    --cbp-toggle-circle-color-border-hover-dark: var(--cbp-toggle-circle-color-border-disabled-dark);
-    --cbp-toggle-circle-color-border-selected-hover: var(--cbp-toggle-circle-color-border-disabled);
-    --cbp-toggle-circle-color-border-selected-hover-dark: var(--cbp-toggle-circle-color-border-disabled-dark);
+    //--cbp-toggle-circle-color-hover: var(--cbp-toggle-circle-color-disabled);
+    //--cbp-toggle-circle-color-hover-dark: var(--cbp-toggle-circle-color-disabled-dark);
+    //--cbp-toggle-circle-color-selected-hover: var(--cbp-toggle-circle-color-disabled);
+    //--cbp-toggle-circle-color-selected-hover-dark: var(--cbp-toggle-circle-color-disabled-dark);
+    //--cbp-toggle-circle-color-border-hover: var(--cbp-toggle-circle-color-border-disabled);
+    //--cbp-toggle-circle-color-border-hover-dark: var(--cbp-toggle-circle-color-border-disabled-dark);
+    //--cbp-toggle-circle-color-border-selected-hover: var(--cbp-toggle-circle-color-border-disabled);
+    //--cbp-toggle-circle-color-border-selected-hover-dark: var(--cbp-toggle-circle-color-border-disabled-dark);
 
     input{
       cursor: not-allowed;
