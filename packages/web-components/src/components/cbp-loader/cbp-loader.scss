@@ -214,7 +214,7 @@ cbp-loader {
       &::before {
         content: '';
         position: absolute;
-        z-index: var(--cbp-z-index-level-1);
+        z-index: 1;
         height: var(--cbp-loader-diameter);
         width: var(--cbp-loader-diameter);
         border-radius: calc(var(--cbp-border-radius-circle) / 2);
@@ -225,7 +225,7 @@ cbp-loader {
       &:after {
         content: '';
         position: absolute;
-        z-index: 1;
+        z-index: 2;
         height: calc(var(--cbp-loader-diameter) - var(--cbp-loader-gutter-width));
         width: calc(var(--cbp-loader-diameter) - var(--cbp-loader-gutter-width));
         border-radius: calc(var(--cbp-border-radius-circle) / 2);
@@ -245,7 +245,7 @@ cbp-loader {
       width: var(--cbp-loader-diameter);
       line-height: var(--cbp-loader-status-description-line-height);
       text-align: center;
-      z-index: 2;
+      z-index: 3;
     }
 
     &:not([determinate]):not([error]):not([success]) .cbp-progress-container::before {
