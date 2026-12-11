@@ -31,6 +31,7 @@ The Form Field component represents a generic, reusable pattern for form fields 
 | --- | --- |
 |  | the default slot holds the form control(s)/input(s). |
 | `"cbp-form-field-description"` | An optional slot for descriptions containing markup. |
+| `"cbp-form-field-extra"` |  |
 | `"cbp-form-field-label"` | An optional slot for labels containing markup. |
 
 ## CSS Custom Properties

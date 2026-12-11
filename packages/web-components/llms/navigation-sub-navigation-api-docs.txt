@@ -53,7 +53,7 @@ The Subnav Item component represents a single navigation link and can also be ne
 | Slot | Description |
 | --- | --- |
 |  | The Subnav Item's children are placed in the default slot. |
-|  | cbp-subnav-item-label - An optional slot in support of a label with markup. Replaces the `label` property if used. |
+| `"cbp-subnav-item-label"` |  |
 
 ## CSS Custom Properties
 

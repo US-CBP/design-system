@@ -1,0 +1,58 @@
+# Content/Popover
+
+## Examples
+
+
+### Popover
+
+```tsx
+({
+  open,
+  height,
+  width,
+  position,
+  color,
+  headerContent,
+  headerClose,
+  bodyContent,
+  actionsLayout,
+  actionsFill,
+  actionsConfig,
+  uid,
+  accessibilityText,
+  context,
+  sx
+}) => {
+  return `
+    <cbp-button
+      color="secondary"
+      target-prop="open"
+      controls="${uid}"
+      ${context && context != 'light-inverts' ? `context="${context}"` : ''}
+    >
+      Open Popover
+    </cbp-button>
+
+    <cbp-popover
+      ${uid ? `uid="${uid}"` : ''}
+      ${accessibilityText ? `accessibility-text="${accessibilityText}"` : ''}
+      ${open ? 'open' : ''}
+      ${height ? `height="${height}"` : ''}
+      ${width ? `width="${width}"` : ''}
+      ${position ? `position="${position}"` : ''}
+      ${color ? `color="${color}"` : ''}
+      ${headerClose ? `header-close="${headerClose}"` : ``}
+      ${context && context != 'light-inverts' ? `context="${context}"` : ''}
+      ${sx ? `sx='${JSON.stringify(sx)}'` : ''}
+    >
+      ${headerContent ? `<div slot="cbp-popover-header">
+        ${headerContent}
+      </div>` : ``}
+      <div>
+        ${bodyContent}
+      </div>
+      ${actionsLayout ? renderActions(uid, actionsLayout, actionsFill, getInvertedContext(context), actionsConfig) : ``}
+    </cbp-popover>
+  `;
+}
+```

@@ -23,6 +23,7 @@ The Card component is a visual treatment for a container meant for similarly-siz
 | --- | --- |
 |  | The default slot contains the body of the card. |
 | `"cbp-card-actions"` | Contains the links/buttons for cards. |
+| `"cbp-card-flag"` |  |
 | `"cbp-card-title"` | Contains the card title, if present. |
 
 ## CSS Custom Properties
