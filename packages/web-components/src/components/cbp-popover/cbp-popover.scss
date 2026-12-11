@@ -1,23 +1,23 @@
 /**
+ * @prop --cbp-popover-color: var(--cbp-color-text-lighter);
+ * @prop --cbp-popover-color-dark: var(--cbp-color-text-darker); 
  * @prop --cbp-popover-color-bg: var(--cbp-color-gray-cool-80); 
  * @prop --cbp-popover-color-bg-dark: var(--cbp-color-gray-cool-5);
  * @prop --cbp-popover-header-color-bg: var(--cbp-color-gray-cool-70);
  * @prop --cbp-popover-header-color-bg-dark: var(--cbp-color-gray-cool-20);
  * @prop --cbp-popover-header-danger-color-bg: var(--cbp-color-danger-darker);
  * @prop --cbp-popover-header-danger-color-bg-dark: var(--cbp-color-danger-light);
- * @prop --cbp-popover-color: var(--cbp-color-text-lighter);
- * @prop --cbp-popover-color-dark: var(--cbp-color-text-darker);
  */
 
 :root {
+  --cbp-popover-color: var(--cbp-color-text-lighter);
+  --cbp-popover-color-dark: var(--cbp-color-text-darker);
   --cbp-popover-color-bg: var(--cbp-color-gray-cool-80);
   --cbp-popover-color-bg-dark: var(--cbp-color-gray-cool-5);
   --cbp-popover-header-color-bg: var(--cbp-color-gray-cool-70);
   --cbp-popover-header-color-bg-dark: var(--cbp-color-gray-cool-20);
   --cbp-popover-header-danger-color-bg: var(--cbp-color-danger-darker);
   --cbp-popover-header-danger-color-bg-dark: var(--cbp-color-danger-light);
-  --cbp-popover-color: var(--cbp-color-text-lighter);
-  --cbp-popover-color-dark: var(--cbp-color-text-darker);
 }
 
 /* 
@@ -25,32 +25,32 @@
  */
 [data-cbp-theme=light] cbp-popover[context*=dark],
 [data-cbp-theme=dark] cbp-popover:not([context=dark-inverts]):not([context=light-always]) {
+  --cbp-popover-color: var(--cbp-popover-color-dark) !important;
   --cbp-popover-color-bg: var(--cbp-popover-color-bg-dark) !important;
   --cbp-popover-header-color-bg: var(--cbp-popover-header-color-bg-dark) !important;
   --cbp-popover-header-danger-color-bg: var(--cbp-popover-header-danger-color-bg-dark) !important;
-  --cbp-popover-color: var(--cbp-popover-color-dark) !important;
 }
 
 cbp-popover {
   display: none;
-  background-color: var(--cbp-popover-color-bg);
-  color: var(--cbp-popover-color);
-  border-radius: var(--cbp-border-radius-3);
-  z-index: var(--cbp-z-index-level-2);
-  box-shadow: var(--cbp-shadow-level-2-center);
-  width: 18rem; //375px(mobile viewport) - 40px rounded up to closest rem
-  min-width: min-content; // avoid situations where actions cause a horizontal scrollbar
-  max-height: 100vh;
-  max-width: 100vw;
   position: absolute;
   top: 0;
   left: 0;
+  z-index: var(--cbp-z-index-level-2);
+  box-shadow: var(--cbp-shadow-level-2-center);
+  color: var(--cbp-popover-color);
+  background-color: var(--cbp-popover-color-bg);
+  border-radius: var(--cbp-border-radius-3);
+  min-width: min-content; // avoid situations where actions cause a horizontal scrollbar
+  width: 18rem; // 288px - reasonable size for a default that works on a small screen
+  max-width: 100vw;
+  max-height: 100vh;
 
   &[open]{
     display: block;
   }
 
-  //Popover Header:
+  // Popover Header
   .cbp-popover-header{
     display: inline-flex;
     align-items: center;
@@ -73,7 +73,7 @@ cbp-popover {
     --cbp-popover-header-color-bg: var(--cbp-popover-header-danger-color-bg);
   }
 
-  //Popover Content
+  // Popover Content
   & > *:not(.cbp-popover-header):not(.cbp-popover-actions-container){
     display: block;
     height: calc(100% - var(--cbp-space-14x) - var(--cbp-space-11x)); //100% - cbp-popover-header - cbp-popover-actions
@@ -81,7 +81,7 @@ cbp-popover {
     overflow-y: auto;
   }
 
-  //Popover actions
+  // Popover actions
   .cbp-popover-actions-container{
     display: flex;
     gap: var(--cbp-space-half-x);
