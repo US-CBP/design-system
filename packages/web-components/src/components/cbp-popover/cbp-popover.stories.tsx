@@ -6,11 +6,14 @@ export default {
   argTypes: {
     uid: {
       description: 'A unique `id` applied to the popover and referenced by the control.',
-      control: 'text',
+      control: 'text'
+    },
+    accessibilityText: {
+      control: 'text'
     },
     open: {
       description: 'Specifies whether the popover is open or closed.',
-      control: 'boolean',
+      control: 'boolean'
     },
     height: {
       description: 'Specifies a custom CSS height for the popover',
@@ -32,7 +35,7 @@ export default {
       name: "Actions Layout",
       description: "Choose actions layout of the popover component",
       control: "select",
-      options: ["single", "double", "triple"],
+      options: ["single", "double", "triple"]
     },
     actionsFill: {
       name: "Actions Fill",
@@ -118,7 +121,7 @@ const renderActions = (uid, layout, fill,  context, { btn1, btn2, btn3 }) => {
   }
 };
 
-const PopoverTemplate = ({open, height, width, position, color, headerContent, headerClose, bodyContent, actionsLayout, actionsFill, actionsConfig, uid, context, sx }) => {
+const PopoverTemplate = ({open, height, width, position, color, headerContent, headerClose, bodyContent, actionsLayout, actionsFill, actionsConfig, uid, accessibilityText, context, sx }) => {
   return `
     <cbp-button
       color="secondary"
@@ -131,6 +134,7 @@ const PopoverTemplate = ({open, height, width, position, color, headerContent, h
 
     <cbp-popover
       ${uid ? `uid="${uid}"` : ''}
+      ${accessibilityText ? `accessibility-text="${accessibilityText}"` : ''}
       ${open ? 'open' : ''}
       ${height ? `height="${height}"` : ''}
       ${width ? `width="${width}"` : ''}

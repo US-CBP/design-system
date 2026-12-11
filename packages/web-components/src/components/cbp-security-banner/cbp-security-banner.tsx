@@ -1,32 +1,30 @@
 import { Component, Host, h, Prop } from '@stencil/core';
 
 /**
- * The Security Banner displays at the top of a page to detail the highest security classification of
- * content present on the page
+ * The Security Banner component is used to notify users if there is classified information on the page(s), 
+ * and to communicate the classification level of information.
 */
-
 @Component({
   tag: 'cbp-security-banner',
   styleUrl: 'cbp-security-banner.scss',
 })
 export class CbpSecurityBanner {
 
-  /** Specifies the level of classification of the security banner */
+  /** Specifies the level of classification of the security banner. */
   @Prop({ reflect: true}) classification: 'unclassified' | 'cui' | 'confidential' = 'unclassified';
 
-  /** Sepcifies if the content of the security banner is visible */
+  /** Specifies whether the content of the security banner is visible. This property is managed internally. */
   @Prop({reflect: true, mutable: true }) open: boolean =  false;
 
-  /** Supports adding inline styles as an object */
+  /** Supports adding inline styles as an object. */
   @Prop() sx: any = {};
 
-  /** Toggle visibility for the security banner content */
-  handleClick() {
+
+  private handleClick() {
     this.open = !this.open;
    }
 
-   getContent(){
-    
+   private getContent(){
     let content: HTMLParagraphElement
 
     switch(this.classification){
@@ -44,18 +42,14 @@ export class CbpSecurityBanner {
   }
 
   render() {
-    
-
     return (
       <Host>
-        <div
-          class='cbp-security-banner-header'
-        >
+        <div class="cbp-security-banner-header">
           <cbp-typography
             variant="subhead"
             class="cbp-security-banner-title"
           >
-            <cbp-icon name="shield" class="cbp-security-banner-icon"></cbp-icon>{this.classification}
+            <cbp-icon name="shield" class="cbp-security-banner-icon" />{this.classification}
           </cbp-typography>
           <cbp-button
             class="cbp-security-banner-expand"
@@ -65,21 +59,17 @@ export class CbpSecurityBanner {
             onClick={() => this.handleClick()}
           >
             Learn More
-            <cbp-icon name="chevron-right" size="var(--cbp-space-3x)"></cbp-icon>
+            <cbp-icon name="chevron-right" size="var(--cbp-space-3x)" />
           </cbp-button>
         </div>
-        <div
-          id='cbp-security-banner-content'
-        >
-          <span
-            class="cbp-security-banner-content-header"
-          >
-              <cbp-icon name="file-circle-exclamation" class="cbp-security-banner-icon"></cbp-icon>{this.classification != 'unclassified' ? 'WARNING' : ''} data access: {this.classification}
+        <div id="cbp-security-banner-content">
+          <span class="cbp-security-banner-content-header">
+            <cbp-icon name="file-circle-exclamation" class="cbp-security-banner-icon" />{this.classification != 'unclassified' ? 'WARNING ' : ''}data access: {this.classification}
           </span>
           {this.getContent()}
+          <slot />
         </div>
       </Host>
     );
   }
-
 }

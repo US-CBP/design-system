@@ -6,16 +6,19 @@ The React Components act as wrappers for each Stencil component. These React fun
 
 ## Installation
 
-Both the React and web component CBP Design System packages should be included in your React application's `package.json`, containing the same version number. E.g.,
+Both the React and web component CBP Design System packages should be included in your React application's `package.json`, containing the same version number, along with the Stencil react output target package, which contains the Lit runtime for the React wrappers. E.g.,
 
 ```JSON
 "dependencies": {
   "react": "^19.2.0",
   "react-dom": "^19.2.0",
-  "@cbpds/web-components": "0.9.0-beta-6",
-  "@cbpds/react-components": "0.9.0-beta-6"
+  "@stencil/react-output-target": "^1.8.2",
+  "@cbpds/web-components": "0.9.0-beta-7",
+  "@cbpds/react-components": "0.9.0-beta-7"
 }
 ```
+
+Note: The "@stencil/react-output-target" package is required as of v0.9.0-beta-7 with the major version upgrade of this package. In v0.9.0-beta-5 and prior, this package was not required in your consuming React application.
 
 ## Usage
 

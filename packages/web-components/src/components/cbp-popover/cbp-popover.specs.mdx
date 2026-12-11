@@ -6,33 +6,39 @@ import { Meta, Markdown } from "@storybook/addon-docs/blocks";
 
 ## Purpose
 
-* the Popover is a container that may be hidden and revealed in relation to a triggering element
+* The Popover is a container that holds content that may be displayed near a triggering element, similar to a tooltip but more persistent and potentially larger.
 
 ## Functional Requirements
 
-* The Popover is a container and its contents are provided by the application (slotted).
-* The Popover is a generic container that positions content in reference to the associated control.
-* The Popover is hidden by default and can be revealed by a control/triggering element.
+* The Popover is a container and its contents are provided by the application (slotted), including optional header and actions.
+* The Popover is loosely coupled with a control/triggering element that is responsible for revealing the Popover.
+* When revealed, the Popover is positioned relative to its control in accordance with the selected `position` property.
 * The Popover may optionally contain a title and/or actions in the form of buttons (or links).
+* The Popover may render a close button in the header if one is not provided in the actions slot.
 
 ## Technical Specifications
 
 ### User Interactions
 
-* A control on the page should be visible to reveal the Popover. This is typically a Button component and is not part of the popover component.
-* Popovers are essentially containers and any user interactions will be handled by slotted content and components.
-* Pressing `escape` will close the popover.
+* A control on the page should be visible to reveal the Popover; this is typically a Button component and is not part of the Popover component.
+* Popovers are essentially containers and any user interactions will be handled by its slotted contents and actions control.
+* The exception is the Popover's header control, if enabled, which will close the Popover when clicked.
+* Pressing `Escape` while focus is within the Popover will close the Popover.
 
 ### Responsiveness
 
+* The popover may be sized contextually based on the expected content size/length, but it has a max-width/height that prevents it from overflowing the viewport.
 * If the specified positioning results in the popover going off-screen, it will be repositioned on-screen by flipping its positioning and/or sliding it if needed.
 
 ### Accessibility
 
-* A Popover has a `role="dialog"` since it functions similar to one.
-* The control references the drawer by `id` with an `aria-controls` attribute.
-* It is highly recommended that the popovers contain a title, using the appropriate level heading.
+* A Popover has a `role="dialog"`.
+* Popovers should always have an accessible label:
+  * If the Popover has a header, it will be automatically referenced as the accessible label for the dialog via `aria-labelledby`.
+  * If the Popover does not have a header, an `accessibilityText` property must be provided to supply an accessible label for the dialog via `aria-label`.
+* Popovers should always have at least one focusable control: either a close button in the header or at least one action button in the actions slot.
+* The control is loosely coupled with the Popover and references the Popover by `id` with an `aria-controls` attribute.
 
 ### Additional Notes and Considerations
 
-*TODO: implement a 'draggable' variant of the popover
+* TODO: Implement a draggable variant of the Popover.
