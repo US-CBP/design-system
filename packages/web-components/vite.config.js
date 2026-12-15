@@ -40,7 +40,6 @@ export default {
               },
             ],
           },
-          setupFiles: ['.storybook/vitest.setup.ts'],
         },
       },
     ],

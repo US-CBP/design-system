@@ -20,13 +20,12 @@ The React Output Target creates React wrapper components (via npm run build-all 
 
 Storybook is a rapidly moving target, releasing roughly twice a year. Upgrading is easier since deprecating our Vanilla package, but care should be taken that the Storybook plugins being used work with the latest releases before upgrading.
 
-### Storybook Tag Badges Add-on
+### Storybook Addons
 
-Allows adding status badges to the left navigation in Storybook, such as "beta" or "new". [https://github.com/Sidnioulz/storybook-addon-tag-badges]
+The Storybook team opened an issue to track plugin upgrades for Storybook 11 support here: [https://github.com/storybookjs/storybook/issues/36283]
 
-### Storybook HTML Add-on
-
-Shows compiled HTML (that updates with control values) in a tab in Storybook. [https://github.com/whitespace-se/storybook-addon-html]
+* Tag Badges: Allows adding status badges to the left navigation in Storybook, such as "beta" or "new". [https://github.com/Sidnioulz/storybook-addon-tag-badges]
+* HTML Add-on: Shows compiled HTML (that updates with control values) in a tab in Storybook. [https://github.com/whitespace-se/storybook-addon-html]
 
 ## Vite
 
