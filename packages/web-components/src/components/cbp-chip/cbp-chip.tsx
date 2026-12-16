@@ -75,7 +75,7 @@ export class CbpChip {
 
   componentDidRender(){
     if (!this.icon) this.icon = this.host.querySelector('cbp-icon');
-    this.icon.name != "plus" ? this.iconName = this.icon.name : '' 
+    this.icon?.name != "plus" ? this.iconName = this.icon?.name : '' 
 
     this.pressed ? this.icon.name = "plus" : this.icon.name = this.iconName;
   
