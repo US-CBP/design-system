@@ -51,7 +51,6 @@ export class CbpChip {
     }
     else {
       this.pressed = !this.pressed;
-      this.pressed ? this.icon.name = "plus" : this.icon.name = this.iconName;
     }
 
     this.chipClick.emit({
@@ -77,6 +76,10 @@ export class CbpChip {
   componentDidLoad() {
     if (!this.icon) this.icon = this.host.querySelector('cbp-icon');
     this.iconName = this.icon.name;
+  }
+
+  componentWillRender(){
+    this.pressed ? this.icon.name = "plus" : this.icon.name = this.iconName;
   }
 
   render() {
