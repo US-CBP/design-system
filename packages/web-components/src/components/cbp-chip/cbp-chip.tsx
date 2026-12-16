@@ -1,4 +1,4 @@
-import { Component, Prop, Element, Event, EventEmitter, Host, h, Watch } from '@stencil/core';
+import { Component, Prop, Element, Event, EventEmitter, Host, h} from '@stencil/core';
 import { setCSSProps } from '../../utils/utils';
 
 /**
