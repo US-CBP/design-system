@@ -33,7 +33,7 @@
     "test": "stencil test --spec --e2e",
     "test.watch": "stencil test --spec --e2e --watchAll",
     "generate": "stencil generate",
-    "storybook": "stencil build --docs && storybook dev -p 6006",
+    "storybook": "stencil build --docs && storybook dev -p 6006 --open",
     "build-storybook": "storybook build",
     "build-pages": "stencil build --docs && storybook build --output-dir storybook-static"
   },
