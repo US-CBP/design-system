@@ -1,4 +1,4 @@
-import { Component, Prop, Element, Event, EventEmitter, Host, h } from '@stencil/core';
+import { Component, Prop, Element, Event, EventEmitter, Host, h, Watch } from '@stencil/core';
 import { setCSSProps } from '../../utils/utils';
 
 /**
@@ -51,7 +51,7 @@ export class CbpChip {
     }
     else {
       this.pressed = !this.pressed;
-      this.pressed ? this.icon.name = "times" : this.icon.name = this.iconName;
+      this.pressed ? this.icon.name = "plus" : this.icon.name = this.iconName;
     }
 
     this.chipClick.emit({
