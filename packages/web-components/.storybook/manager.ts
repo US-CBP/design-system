@@ -3,10 +3,12 @@ import CBPTheme from './theme';
 
 addons.setConfig({
   theme: CBPTheme,
-  showToolbar: true,
+  layout: {
+    showToolbar: true,
+  },
   toolbar: {
     //zoom: { hidden: true },
-    backgrounds: { hidden: true } // doesn't seem to work for background buttons; does for zoom though
+    backgrounds: { hidden: true }, // doesn't seem to work for background buttons; does for zoom though
   },
   layoutCustomisations: {
     // Always hide the toolbar on docs pages, and always show on stories (ideally respect user preferences elsewhere, but it's auto-hiding for me).
