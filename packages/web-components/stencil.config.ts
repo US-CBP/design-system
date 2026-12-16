@@ -65,8 +65,11 @@ export const config: Config = {
   preamble: 'CPB Design System web components - built with Stencil',
   extras: {
     enableImportInjection: true,
-    experimentalSlotFixes: true,
-    experimentalScopedSlotChanges: true
+    //experimentalSlotFixes: true, // don't use - contains all 4 of the following
+    //slotChildNodesFix: true, // IE11 and Edge without Shadow DOM support is not needed
+    //scopedSlotTextContentFix: true, // we don't use scoped components
+    appendChildSlotFix: true, // handles slotting elements after the component has been rendered
+    //cloneNodeFix: true // fixes cloning a component that uses the slot polyfill
   },
   plugins: [
     sass({

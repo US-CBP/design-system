@@ -88,6 +88,49 @@ const renderPreHydrated: DecoratorFunction<WebComponentsRenderer> = (storyFn, co
   return story;
 };
 
+/*
+// Potential fix for A11y Panel giving false positives on pre-rendered code
+const waitForStencilReady = async (root: HTMLElement) => {
+  const waitPass = async () => {
+    const customEls = Array.from(root.querySelectorAll('*')).filter((el) =>
+      el.tagName.includes('-')
+    );
+    await Promise.all(
+      customEls.map(async (el) => {
+        await customElements.whenDefined(el.localName);
+        const stencilEl = el as HTMLElement & {
+          componentOnReady?: () => Promise<unknown>;
+        };
+        if (typeof stencilEl.componentOnReady === 'function') {
+          await stencilEl.componentOnReady();
+        }
+      })
+    );
+  };
+  // Re-check until element count stabilizes so child <cbp-*> elements
+  // rendered by parent components also finish hydrating
+  let prevCount = -1;
+  while (true) {
+    await waitPass();
+    const count = root.querySelectorAll('*').length;
+    if (count === prevCount) break;
+    prevCount = count;
+  }
+  // Flush a frame so Stencil's async update queue (e.g. after control updates)
+  // and `.hydrated` styles are committed to the DOM
+  await new Promise((resolve) => requestAnimationFrame(resolve));
+};
+
+/*
+const preview: Preview = {
+  afterEach: async ({ canvasElement }) => {
+    await waitForStencilReady(canvasElement);
+  },
+  // ...existing decorators, globalTypes, parameters
+};
+*/
+
+
 const preview: Preview = {
   decorators: [renderPreHydrated, withWrapper, withAnimationControl], //, contentDirectionProvider
   globalTypes: {
