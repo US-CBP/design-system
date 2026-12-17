@@ -74,11 +74,12 @@ export class CbpChip {
   }
 
   componentDidRender(){
+    // If an icon isn't found by ref, query for a slotted custom icon
     if (!this.icon) this.icon = this.host.querySelector('cbp-icon');
-    this.icon?.name != "plus" ? this.iconName = this.icon?.name : '' 
-
-    this.pressed ? this.icon.name = "plus" : this.icon.name = this.iconName;
-  
+    // Store a custom icon name for toggling
+    if(this.icon?.name != "plus") this.iconName = this.icon?.name;
+    // When pressed, toggle the icon
+    this.pressed && this.icon ? this.icon.name = "plus" : this.icon.name = this.iconName;
   }
 
   render() {
@@ -88,10 +89,10 @@ export class CbpChip {
           type="button"
           name={this.name}
           value={this.value}
+          disabled={this.disabled}
           aria-pressed={`${this.pressed}`}
           ref={(el) => this.button = el}
           onClick={(e) => this.handleClick(e)}
-          disabled={this.disabled}
         >
           <span class="cbp-chip__label">
             <slot />
