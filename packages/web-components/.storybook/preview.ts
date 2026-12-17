@@ -51,7 +51,7 @@ const withAnimationControl: DecoratorFunction<WebComponentsRenderer> = storyFn =
 };
 
 // Get the Pre-rendered Stencil web component code for the HTML Panel
-var DEFAULT_ROOT_SELECTOR = '#storybook-root, #root';
+var DEFAULT_ROOT_SELECTOR = 'decorator-root,cbp-app:not(:has(decorator-root))' //'#storybook-root, #root';
 const renderPreHydrated: DecoratorFunction<WebComponentsRenderer> = (storyFn, context) => {
   const parameters = context.parameters?.html || {};
   const rootSelector = parameters.root || DEFAULT_ROOT_SELECTOR;
@@ -164,16 +164,18 @@ const preview: Preview = {
     },
   },
   initialGlobals: {
-    mode: globalThis.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : globalThis.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'system', //'system', 
+    mode: 'system', // globalThis.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : globalThis.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'system', //'system', 
   },
   parameters: {
     docs: {
       theme: globalThis.matchMedia('(prefers-color-scheme: dark)').matches ? themes.dark : themes.light,
+      codePanel: false,
       story: {
         inline: true,
         height: '250px',
       },
     },
+
     actions: {
       disable: true,
       //argTypesRegex: '^on.*'
@@ -182,12 +184,14 @@ const preview: Preview = {
       disable: true,
     },
     controls: {
-      //expanded: true,
+      //expanded: true, // shows description and default value
       hideNoControlsWarning: true,
     },
     html: {
       //root: 'cbp-app', // default: #storybook-root
       root: 'decorator-root,cbp-app:not(:has(decorator-root))', // you can add a decorator-root element to the story to change the story's root at any level.
+      panelTitle: 'Markup',
+      //collapseEmptyAttributes: true, // this isn't working well enough to remove my regex above
       removeComments: true,
       removeEmptyComments: true,
       //prettier: {

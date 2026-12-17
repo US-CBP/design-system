@@ -1,7 +1,7 @@
 export default {
   title: 'Introduction',
   parameters: {
-    options: { showPanel: false },
+    //options: { showPanel: false },
   },
 };
 
