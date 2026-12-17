@@ -9,11 +9,12 @@ The React components are wrappers generated from this package and will share the
 * Improved accessibility of the `cbp-popover` components by adding an accessible label referencing the Popover header or the `accessibilityText` property.
 * Fixed `cbp-toggle` styling for disabled controls that were in a checked state.
 * Fixed a `cbp-loader` regression that caused some variants to display incorrectly.
+* Upgraded Storybook to v11.0.7 (new major release).
 
 ## [0.9.0-beta.7] 12-09-2026
 
 * Fix React components package (missing files) and updated package readme.md.
-  * BREAKING: You now need to add "@stencil/react-output-target" to your React app's dependencies in addition to "@cbpds/web-components" and "@cbpds/react-components" when using the React wrappers.
+  * BREAKING: You now need to add `@stencil/react-output-target` to your React app's dependencies in addition to `@cbpds/web-components` and `@cbpds/react-components` when using the React wrappers.
   * React 19 and higher has full support for native web components, however, making the React wrappers optional.
 
 ## [0.9.0-beta.6] 12-07-2026
