@@ -121,10 +121,10 @@ export class CbpPopover {
             {this.headerClose ? 
               <cbp-button 
                 variant="square"
-                target-prop="open" 
+                targetProp="open" 
                 controls={this.uid}
                 context={getInvertedContext(this.context)}
-                accessibility-text="Close Popover"
+                accessibilityText="Close Popover"
                 sx='{"margin-left":"auto"}'
               >
                 <cbp-icon name="circle-xmark" />
