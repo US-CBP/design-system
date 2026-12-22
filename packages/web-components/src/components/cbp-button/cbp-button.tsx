@@ -106,7 +106,7 @@ export class CbpButton {
     if(e.key == 'Escape') {
       if(this?.targetProp && this?.controls){ //todo: should check for the 'open'
         this.controlTarget = document.querySelector(`#${this?.controls}`)
-        this.controlTarget[this.targetProp] = false;
+        if(this.controlTarget) this.controlTarget[this.targetProp] = false;
       }
     }
   }
