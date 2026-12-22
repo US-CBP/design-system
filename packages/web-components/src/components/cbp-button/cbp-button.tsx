@@ -104,8 +104,8 @@ export class CbpButton {
 
   handleKeyUp(e){
     if(e.key == 'Escape') {
-      if(this.targetProp && this.controls){
-        this.controlTarget = document.querySelector(`#${this.controls}`)
+      if(this?.targetProp && this?.controls){
+        this.controlTarget = document?.querySelector(`#${this.controls}`)
         this.controlTarget[this.targetProp] = false;
       }
     }

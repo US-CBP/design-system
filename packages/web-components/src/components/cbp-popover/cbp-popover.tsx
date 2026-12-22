@@ -68,6 +68,10 @@ export class CbpPopover {
     this.open = false;
   }
 
+  private handleKeyUp(e) {
+    if(e.key == 'Escape') this.closePopover();
+  }
+
   componentDidLoad() {
     setCSSProps(this.host, {
       'height': this.height,
@@ -104,9 +108,9 @@ export class CbpPopover {
       <Host
         id={this.uid}
         role="dialog"
-        aria-labelledby={!this.accessibilityText && this.host.querySelector('[slot=cbp-popover-header]') ? `${this.uid}-header` : null}
-        aria-label={this.accessibilityText}
-      
+        ariaLabelledby={!this.accessibilityText && this.host.querySelector('[slot=cbp-popover-header]') ? `${this.uid}-header` : null}
+        ariaLabel={this.accessibilityText}
+        onKeyUp={e => this.handleKeyUp(e)}
       >
         { this.host.querySelector('[slot=cbp-popover-header]') &&
           <div 
@@ -117,10 +121,10 @@ export class CbpPopover {
             {this.headerClose ? 
               <cbp-button 
                 variant="square"
-                target-prop="open" 
+                targetProp="open" 
                 controls={this.uid}
                 context={getInvertedContext(this.context)}
-                accessibility-text="Close Popover"
+                accessibilityText="Close Popover"
                 sx='{"margin-left":"auto"}'
               >
                 <cbp-icon name="circle-xmark" />
