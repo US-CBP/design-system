@@ -102,6 +102,14 @@ export class CbpButton {
   /** A custom event emitted when the component has completed loading and its internal lifecycles. */
   @Event() componentLoad: EventEmitter;
 
+  handleKeyUp(e){
+    if(e.key == 'Escape') {
+      if(this.targetProp && this.controls){
+        this.controlTarget = document.querySelector(`#${this.controls}`)
+        this.controlTarget[this.targetProp] = false;
+      }
+    }
+  }
 
   handleClick(e): void {
     // Since the click event may be triggered from the host, only handle it if the button is not disabled
@@ -221,7 +229,10 @@ export class CbpButton {
     // rendered button
     else if (this.tag === 'button') {
       return (
-        <Host onClick={(e) => this.handleClick(e)}>
+        <Host 
+          onClick={(e) => this.handleClick(e)}
+          onKeyUp={(e) => this.handleKeyUp(e)}
+        >
           <button
             {...this.persistedAttrs}
             {...attrs}

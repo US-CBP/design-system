@@ -68,10 +68,6 @@ export class CbpPopover {
     this.open = false;
   }
 
-  private handleKeyUp(e) {
-    if(e.key == 'Escape') this.closePopover();
-  }
-
   componentDidLoad() {
     setCSSProps(this.host, {
       'height': this.height,
@@ -110,7 +106,7 @@ export class CbpPopover {
         role="dialog"
         aria-labelledby={!this.accessibilityText && this.host.querySelector('[slot=cbp-popover-header]') ? `${this.uid}-header` : null}
         aria-label={this.accessibilityText}
-        onKeyUp={e => this.handleKeyUp(e)}
+      
       >
         { this.host.querySelector('[slot=cbp-popover-header]') &&
           <div 
