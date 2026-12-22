@@ -108,8 +108,8 @@ export class CbpPopover {
       <Host
         id={this.uid}
         role="dialog"
-        ariaLabelledby={!this.accessibilityText && this.host.querySelector('[slot=cbp-popover-header]') ? `${this.uid}-header` : null}
-        ariaLabel={this.accessibilityText}
+        aria-labelledby={!this.accessibilityText && this.host.querySelector('[slot=cbp-popover-header]') ? `${this.uid}-header` : null}
+        aria-label={this.accessibilityText}
         onKeyUp={e => this.handleKeyUp(e)}
       >
         { this.host.querySelector('[slot=cbp-popover-header]') &&
