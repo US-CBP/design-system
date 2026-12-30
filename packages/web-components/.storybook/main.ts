@@ -17,7 +17,9 @@ const config: StorybookConfig = {
   framework: {
     //name: "@stencil/storybook-plugin" // TODO: try out the stencil plugin to see what it has to offer
     name: getAbsolutePath('@storybook/web-components-vite'),
-    options: { customElementsManifest: '../custom-elements.json' },
+    options: { 
+      customElementsManifest: '../custom-elements.json' 
+    },
   },
   stories: ['../src/**/*.mdx', '../src/**/*.stories.@(js|jsx|mjs|ts|tsx)'],
   addons: [
