@@ -65,7 +65,6 @@
 
     "storybook-addon-tag-badges": "^4.1.2",
     "@whitespace/storybook-addon-html": "^9.1.0",
-    "prettier": "^3.10.3",
     
     "@fluentui/storybook-llms-extractor": "^0.0.4",
 
