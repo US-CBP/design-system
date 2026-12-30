@@ -48,79 +48,26 @@
     "./packages/react-components"
   ],
   "dependencies": {
-    "vite": "^6.1.1"
+    "vite": "^8.0.0"
   },
   "devDependencies": {
-    "@types/node": "^24.5.1",
-    "eslint": "^8.55.0",
-    "eslint-config-prettier": "^8.10.0",
-    "eslint-plugin-react": "^7.33.2",
-    "eslint-plugin-react-hooks": "^4.6.0",
-    "eslint-plugin-react-refresh": "^0.4.5",
     "lerna": "^6.4.1",
-    "postcss-scss": "^4.0.9",
-    "prettier": "^3.5.3",
-    "stylelint": "^14.16.1",
-    "stylelint-config-prettier": "^9.0.5",
-    "stylelint-config-recommended": "^9.0.0",
-    "stylelint-scss": "^4.7.0",
-    "typescript": "^6.0.0"
-  },
-  "eslintConfig": {
-    "env": {
-      "browser": true,
-      "es2021": true
-    },
-    "plugins": [
-      "react",
-      "react-refresh"
-    ],
-    "extends": [
-      "eslint:recommended",
-      "prettier",
-      "plugin:react/recommended",
-      "plugin:@typescript-eslint/recommended",
-      "plugin:react-hooks/recommended",
-      "plugin:react/jsx-runtime"
-    ],
-    "ignorePatterns": [
-      "dist"
-    ],
-    "parserOptions": {
-      "ecmaVersion": "latest",
-      "sourceType": "module"
-    },
-    "overrides": [],
-    "rules": {
-      "semi": [
-        "error",
-        "always"
-      ],
-      "quotes": [
-        "error",
-        "single"
-      ],
-      "react-refresh/only-export-components": "warn"
-    }
-  },
-  "prettier": {
-    "trailingComma": "es5",
-    "tabWidth": 2,
-    "singleQuote": true,
-    "max_line_length": 120
-  },
-  "stylelint": {
-    "extends": [
-      "stylelint-config-prettier",
-      "stylelint-config-recommended"
-    ],
-    "customSyntax": "postcss-scss",
-    "plugins": [
-      "stylelint-scss"
-    ],
-    "rules": {
-      "at-rule-no-unknown": null,
-      "scss/at-rule-no-unknown": true
-    }
+    "typescript": "^6.0.0",
+    "@types/node": "^24.5.1",
+
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "@eslint-react/eslint-plugin": "^5.30.10",
+    "@eslint/css": "^2.0.1",
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.1.2",
+    "@eslint/markdown": "^9.1.0",
+    "typescript-eslint": "^8.79.0",
+
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0",
+    "stylelint-config-standard-scss": "^18.0.0",
+    "stylelint-scss": "^7.6.1",
+    "postcss-scss": "^4.0.9"
   }
 }
