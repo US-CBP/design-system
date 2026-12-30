@@ -1,0 +1,7 @@
+{
+  "editor.tabSize": 2,
+  "editor.mouseWheelZoom": false,
+  "editor.wordWrap": "on",
+  "stylelint.lintFiles.glob": "**/*.{css,scss}",
+  "markdownlint.config": {},
+}

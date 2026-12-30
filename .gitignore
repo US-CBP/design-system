@@ -128,8 +128,8 @@ _site
 # Stores VSCode versions used for testing VSCode extensions
 .vscode-test
 
-# vscode - unless there are project settings we wish to commit.
-.vscode/
+# vscode - unless there are project settings we wish to commit. (There are)
+#.vscode/
 
 # yarn v2
 .yarn/cache
