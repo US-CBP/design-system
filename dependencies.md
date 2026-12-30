@@ -16,6 +16,11 @@ The React Output Target creates React wrapper components (via npm run build-all 
 * Focus Trap - [https://github.com/focus-trap/focus-trap]
   * Tabbable - [https://github.com/focus-trap/tabbable/]
 
+## Web Component Helpers
+
+* WC Toolkit JSX Types generates JSX typings as part of our distributable package that allow React applications to recognize the CBP design system web components and APIs: [https://github.com/wc-toolkit/jsx-types]
+* Custom Elements Manifest Analyzer: Even though Storybook now comes with this functionality baked in, the JSX Types generation is currently requires this package separately: [https://github.com/open-wc/custom-elements-manifest]
+
 ## Storybook
 
 Storybook is a rapidly moving target, releasing roughly twice a year. Upgrading is easier since deprecating our Vanilla package, but care should be taken that the Storybook plugins being used work with the latest releases before upgrading.
@@ -26,6 +31,11 @@ The Storybook team opened an issue to track plugin upgrades for Storybook 11 sup
 
 * Tag Badges: Allows adding status badges to the left navigation in Storybook, such as "beta" or "new". [https://github.com/Sidnioulz/storybook-addon-tag-badges]
 * HTML Add-on: Shows compiled HTML (that updates with control values) in a tab in Storybook. [https://github.com/whitespace-se/storybook-addon-html]
+  * Prettier is a peer-dependency of the HTML Add-on: [https://github.com/prettier/prettier]
+
+### Related Packages
+
+Fluent UI Storybook llms Extractor is used to read live Storybook documentation and convert it to llms.txt files: [https://github.com/microsoft/fluentui/tree/master/tools/storybook-llms-extractor)]
 
 ## Vite
 

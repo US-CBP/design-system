@@ -1,7 +1,7 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": {
-    "allowSyntheticDefaultImports": true,
+    //"allowSyntheticDefaultImports": true,
     "allowUnreachableCode": false,
     "declaration": false,
     "experimentalDecorators": true,
@@ -20,7 +20,7 @@
     "jsx": "react",
     "jsxFactory": "h",
     "resolveJsonModule": true,
-    "esModuleInterop": true,
+    //"esModuleInterop": true,
     "skipLibCheck": true,
     "paths": {
       "@assets/*": ["./assets/*"],

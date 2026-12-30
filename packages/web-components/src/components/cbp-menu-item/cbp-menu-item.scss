@@ -41,7 +41,7 @@
   --cbp-menu-item-color-bg-focus-dark: var(--cbp-color-interactive-focus-dark);
 
   --cbp-menu-item-color-active: var(--cbp-color-text-darkest);
-  --cbp-menu-item-color-active-dark: var(---cbp-color-text-lightest);
+  --cbp-menu-item-color-active-dark: var(--cbp-color-text-lightest);
   --cbp-menu-item-color-bg-active: var(--cbp-color-interactive-active-light);
   --cbp-menu-item-color-bg-active-dark: var(--cbp-color-interactive-active-dark);
 
@@ -73,7 +73,7 @@ cbp-menu-item {
   margin-bottom: 0;
   width: 100%;
   height: var(--cbp-space-9x);
-  background: var(-cbp-menu-item-color-bg);
+  background: var(--cbp-menu-item-color-bg);
 
   &:first-child,
   &:first-child a, 
