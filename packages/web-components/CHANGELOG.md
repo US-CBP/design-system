@@ -9,7 +9,9 @@ The React components are wrappers generated from this package and will share the
 * Improved accessibility of the `cbp-popover` components by adding an accessible label referencing the Popover header or the `accessibilityText` property.
 * Fixed `cbp-toggle` styling for disabled controls that were in a checked state.
 * Fixed a `cbp-loader` regression that caused some variants to display incorrectly.
-* Upgraded Storybook to v11.0.7 (new major release).
+* Upgraded Storybook to v11.1.2 (new major release).
+* Upgraded numerous development packages, including ESlist, Stylelint, Vite, Typescript, and node and Jest types.
+* Removed Jest and Puppeteer.
 
 ## [0.9.0-beta.7] 12-09-2026
 

@@ -6,6 +6,16 @@ Many (but not all) of these issues may be flagged when used within a strongly ty
 
 ## From BETA Versions
 
+### Prior to BETA 7 release (December 9, 2026)
+
+* React Components: You now need to add `@stencil/react-output-target` to your React app's dependencies in addition to `@cbpds/web-components` and `@cbpds/react-components` when using the React wrappers.
+* Updated `cbp-list`, `cbp-section`, and `cbp-typography` to validate the specified tags rendered against valid values. If you were specifying unsupported values in the `tag` property, it will no longer work and a console warning will be logged.
+* Updated the `cbp-footer` component to include the DHS Seal and identifying text.
+  * Some small changes were made to the slotted content in the internal footer story, which should be updated or re-copied into applications already using the CBP design system.
+  * The DHS Seal is included in the CBP DS distribution and should be copied into the project's assets/img directory in the same location as the CBP Seal.
+  * Created a story for the external footer pattern, which should be used for all public-facing website/applications.
+  * Renamed the `cbp-tooltip`'s `fieldId` property to `uid` for accuracy and consistency. This property is optional and is automatically generated if not specified, so it only needs to be updated where set explicitly.
+
 ### Prior to BETA 2 release (August 5, 2026)
 
 * Renamed the `cbp-tooltip`'s `fieldId` property to `uid` for accuracy and consistency. This property is optional and is automatically generated if not specified, so it only needs to be updated where set explicitly.
